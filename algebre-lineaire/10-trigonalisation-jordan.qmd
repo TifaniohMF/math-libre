@@ -1,0 +1,38 @@
+---
+title: "Chapitre 10 : Trigonalisation et réduction de Jordan"
+subtitle: "L3 à M1 · environ 6 h · Prérequis : chapitre 7"
+jupyter: python3
+---
+
+::: {.callout-note title="Chapitre à rédiger"}
+Ce chapitre est un squelette. Pour l'écrire, copie la structure du [chapitre 1](01-systemes-lineaires.qmd) et du [modèle de fiche](https://github.com/VOTRE-NOM/maths-libre/blob/main/modele/modele-fiche.qmd), puis lis la page [Contribuer](../contribuer.qmd).
+:::
+
+## Objectifs
+
+- Utiliser polynôme minimal et théorème de Cayley-Hamilton
+- Trigonaliser une matrice
+
+## Cours
+
+*À rédiger.*
+
+## Exemples
+
+*À rédiger.*
+
+## Exercices
+
+*À rédiger : 3 exercices (★, ★★, ★★★) avec corrigés dans des blocs `<details>`.*
+
+## Erreurs fréquentes
+
+*À rédiger.*
+
+## Mini-projet Python
+
+*Idée : Vérifier Cayley-Hamilton avec SymPy.*
+
+## Pour aller plus loin
+
+Voir la page [Ressources](../ressources/index.qmd).

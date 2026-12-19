@@ -1,0 +1,68 @@
+project:
+  type: website
+  output-dir: _site
+
+lang: fr
+
+website:
+  title: "Maths Libre"
+  description: "Apprendre les mathématiques pas à pas, gratuitement. Du L1 au Master."
+  # À remplacer par ton adresse GitHub Pages et ton dépôt
+  site-url: "https://VOTRE-NOM.github.io/maths-libre"
+  repo-url: "https://github.com/VOTRE-NOM/maths-libre"
+  repo-actions: [edit, issue]
+  back-to-top-navigation: true
+  page-navigation: true
+  navbar:
+    left:
+      - text: "Parcours"
+        href: algebre-lineaire/index.qmd
+      - text: "Ressources"
+        href: ressources/index.qmd
+      - text: "Glossaire"
+        href: glossaire.qmd
+      - text: "Contribuer"
+        href: contribuer.qmd
+      - text: "À propos"
+        href: a-propos.qmd
+  sidebar:
+    - title: "Algèbre linéaire"
+      style: docked
+      contents:
+        - algebre-lineaire/index.qmd
+        - section: "Niveau 1 (L1)"
+          contents:
+            - algebre-lineaire/01-systemes-lineaires.qmd
+            - algebre-lineaire/02-calcul-matriciel.qmd
+            - algebre-lineaire/03-espaces-vectoriels.qmd
+            - algebre-lineaire/04-bases-et-dimension.qmd
+            - algebre-lineaire/05-applications-lineaires.qmd
+            - algebre-lineaire/06-determinants.qmd
+        - section: "Niveau 2 (L2)"
+          contents:
+            - algebre-lineaire/07-diagonalisation.qmd
+            - algebre-lineaire/08-espaces-euclidiens.qmd
+            - algebre-lineaire/09-theoreme-spectral.qmd
+        - section: "Niveau 3 (L3 - M1)"
+          contents:
+            - algebre-lineaire/10-trigonalisation-jordan.qmd
+            - algebre-lineaire/11-svd-moindres-carres.qmd
+            - algebre-lineaire/12-algebre-lineaire-numerique.qmd
+        - formules.qmd
+  page-footer:
+    left: "Contenus sous CC BY-SA 4.0 · Code sous licence MIT"
+    right: "Fait à Antananarivo"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-title: "Sur cette page"
+    html-math-method: katex   # beaucoup plus léger que MathJax
+    code-copy: true
+    smooth-scroll: false
+    fig-format: svg
+
+execute:
+  freeze: auto   # ne ré-exécute le code Python que si le fichier change

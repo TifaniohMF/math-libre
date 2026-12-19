@@ -1,0 +1,19 @@
+---
+title: "À propos"
+---
+
+**Maths Libre** est un projet étudiant, gratuit et open source, né à Antananarivo (Madagascar).
+
+## Objectif
+
+Offrir un parcours progressif et en français pour apprendre les mathématiques, avec du code Python,
+en restant utilisable sur mobile et avec une connexion limitée.
+
+## Licences
+
+- Contenus : [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)
+- Code : licence MIT
+
+## Contact
+
+Ouvre une *issue* sur le dépôt GitHub, ou écris à : *(à compléter)*.

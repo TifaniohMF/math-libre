@@ -1,0 +1,25 @@
+---
+title: "Contribuer"
+---
+
+Tout le monde peut aider, même sans connaître Git à fond.
+
+## Façons de contribuer
+
+- **Corriger** une faute ou une erreur de maths (le bouton « Edit this page » ouvre le fichier sur GitHub).
+- **Ajouter un exercice corrigé** à un chapitre existant.
+- **Écrire un chapitre** à partir du [modèle de fiche](https://github.com/VOTRE-NOM/maths-libre/blob/main/modele/modele-fiche.qmd).
+- **Proposer une ressource** gratuite et légale.
+- **Relire** un chapitre et signaler ce qui n'est pas clair.
+
+## Démarrer
+
+1. Cherche une *issue* étiquetée `good first issue` sur le dépôt.
+2. Fais un *fork*, crée une branche, modifie, puis ouvre une *pull request*.
+3. Le guide détaillé est dans le fichier `CONTRIBUTING.md` du dépôt.
+
+## Règles essentielles
+
+- Écris avec **tes propres mots** : ne copie pas de textes sous licence NC (Exo7, MIT OCW).
+- Chaque exercice a un **corrigé** complet.
+- Ta contribution est publiée sous **CC BY-SA 4.0** (contenus) et **MIT** (code).

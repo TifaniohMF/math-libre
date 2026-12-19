@@ -1,0 +1,16 @@
+# Notebooks
+
+Notebooks Python associés aux chapitres. Code sous licence MIT.
+
+| Notebook | Chapitre |
+|---|---|
+| `01_pivot_de_gauss.ipynb` | 1. Systèmes linéaires |
+
+## Lancer un notebook
+
+```bash
+pip install -r ../requirements.txt
+jupyter notebook
+```
+
+Ajoute un notebook par chapitre, nommé `NN_titre_court.ipynb`, avec des cellules courtes et commentées.

@@ -1,0 +1,18 @@
+---
+title: "Glossaire"
+---
+
+Glossaire français, avec l'équivalent anglais pour lire les ressources internationales.
+
+| Français | Anglais | Définition courte |
+|---|---|---|
+| Pivot | pivot | Coefficient non nul utilisé pour éliminer une colonne |
+| Matrice échelonnée | row echelon form | Matrice dont les pivots descendent en escalier |
+| Rang | rank | Nombre de pivots, dimension de l'image |
+| Noyau | kernel / null space | Vecteurs envoyés sur zéro par l'application |
+| Image | image / range | Ensemble des valeurs prises par l'application |
+| Base | basis | Famille libre et génératrice |
+| Valeur propre | eigenvalue | Scalaire $\lambda$ tel que $Av=\lambda v$ pour un $v\neq0$ |
+| Vecteur propre | eigenvector | Vecteur $v\neq0$ tel que $Av=\lambda v$ |
+
+*Ajoute un terme par pull request, en gardant l'ordre alphabétique.*

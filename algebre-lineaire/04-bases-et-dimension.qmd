@@ -1,0 +1,38 @@
+---
+title: "Chapitre 4 : Bases et dimension"
+subtitle: "L1 · environ 4 h · Prérequis : chapitre 3"
+jupyter: python3
+---
+
+::: {.callout-note title="Chapitre à rédiger"}
+Ce chapitre est un squelette. Pour l'écrire, copie la structure du [chapitre 1](01-systemes-lineaires.qmd) et du [modèle de fiche](https://github.com/VOTRE-NOM/maths-libre/blob/main/modele/modele-fiche.qmd), puis lis la page [Contribuer](../contribuer.qmd).
+:::
+
+## Objectifs
+
+- Décider si une famille est libre, génératrice ou une base
+- Calculer la dimension d'un espace et le rang d'une famille
+
+## Cours
+
+*À rédiger.*
+
+## Exemples
+
+*À rédiger.*
+
+## Exercices
+
+*À rédiger : 3 exercices (★, ★★, ★★★) avec corrigés dans des blocs `<details>`.*
+
+## Erreurs fréquentes
+
+*À rédiger.*
+
+## Mini-projet Python
+
+*Idée : Extraire une base d'une famille génératrice avec SymPy.*
+
+## Pour aller plus loin
+
+Voir la page [Ressources](../ressources/index.qmd).

@@ -1,0 +1,45 @@
+---
+title: "Ressources gratuites"
+subtitle: "Sélection commentée pour l'algèbre linéaire"
+---
+
+::: {.callout-warning title="Liens à vérifier"}
+Les liens peuvent changer. Si l'un d'eux ne fonctionne plus, ouvre une *issue* sur le dépôt.
+Chaque ressource indique sa **licence** quand elle est connue. Ne copie dans ce site que les contenus dont la licence l'autorise.
+:::
+
+## Cours en français
+
+| Ressource | Niveau | Remarque |
+|---|---|---|
+| Exo7, « Algèbre linéaire » (exo7.emath.fr) | L1 à L2 | Cours PDF, vidéos et exercices corrigés. Licence CC BY-NC-SA : lien seulement. |
+| Bibmath (bibmath.net) | L1 à L3 | Cours et exercices. À vérifier : licence. |
+
+## Cours en anglais
+
+| Ressource | Niveau | Remarque |
+|---|---|---|
+| MIT OpenCourseWare 18.06 (G. Strang) | L1 à L2 | Vidéos et devoirs. Licence CC BY-NC-SA. |
+| *Interactive Linear Algebra* (Margalit, Rabinoff) | L1 | Livre libre et interactif. |
+| *Linear Algebra* (J. Hefferon) | L1 | Livre PDF libre avec corrigés. À vérifier : licence exacte. |
+| *Mathematics for Machine Learning* (mml-book.com) | L3 à M1 | PDF gratuit, lien avec le ML. |
+
+## Vidéos
+
+| Ressource | Remarque |
+|---|---|
+| 3Blue1Brown, « Essence of linear algebra » | Intuition géométrique. Sous-titres français à vérifier. |
+| Vidéos d'Exo7 (YouTube) | Courtes, en français. |
+
+::: {.callout-tip title="Connexion limitée"}
+Privilégie les textes et les notebooks. Pour les vidéos, choisis la qualité 144p ou 240p et télécharge-les depuis un wifi universitaire quand c'est possible, dans le respect des conditions d'utilisation.
+:::
+
+## Outils interactifs
+
+- Immersive Linear Algebra (immersivemath.com) : visualisations en 3D.
+- LibreTexts (libretexts.org) : manuels libres en anglais.
+
+## Proposer une ressource
+
+Ouvre une *issue* avec : titre, auteur, lien, licence, niveau, et pourquoi elle est utile.

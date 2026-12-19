@@ -1,0 +1,38 @@
+---
+title: "Chapitre 5 : Applications linéaires"
+subtitle: "L1 · environ 4 h · Prérequis : chapitres 3 et 4"
+jupyter: python3
+---
+
+::: {.callout-note title="Chapitre à rédiger"}
+Ce chapitre est un squelette. Pour l'écrire, copie la structure du [chapitre 1](01-systemes-lineaires.qmd) et du [modèle de fiche](https://github.com/VOTRE-NOM/maths-libre/blob/main/modele/modele-fiche.qmd), puis lis la page [Contribuer](../contribuer.qmd).
+:::
+
+## Objectifs
+
+- Déterminer noyau et image d'une application linéaire
+- Appliquer le théorème du rang
+
+## Cours
+
+*À rédiger.*
+
+## Exemples
+
+*À rédiger.*
+
+## Exercices
+
+*À rédiger : 3 exercices (★, ★★, ★★★) avec corrigés dans des blocs `<details>`.*
+
+## Erreurs fréquentes
+
+*À rédiger.*
+
+## Mini-projet Python
+
+*Idée : Visualiser en 2D l'effet d'une application linéaire.*
+
+## Pour aller plus loin
+
+Voir la page [Ressources](../ressources/index.qmd).

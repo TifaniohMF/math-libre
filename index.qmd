@@ -1,0 +1,33 @@
+---
+title: "Maths Libre"
+subtitle: "Apprendre les mathématiques pas à pas, gratuitement"
+toc: false
+---
+
+Un site **gratuit**, **léger** et **open source** pour apprendre les mathématiques, du L1 au Master.
+Chaque chapitre associe un cours, des exercices corrigés, un notebook Python et une sélection de ressources libres.
+
+## Commencer
+
+::: {.callout-tip title="Premier parcours : algèbre linéaire"}
+De la résolution d'un système d'équations à la décomposition en valeurs singulières.
+[Ouvrir le parcours](algebre-lineaire/index.qmd)
+:::
+
+## Comment ça marche
+
+1. Lis la **fiche de cours** du chapitre.
+2. Cherche les **exercices** avant de regarder le corrigé.
+3. Lance le **notebook Python** pour voir la notion en action.
+4. Complète avec les **ressources externes** (cours, vidéos, exercices) du chapitre.
+
+## Pourquoi ce site
+
+- **Un fil conducteur** du L1 au Master, au lieu d'un découpage par niveau.
+- **Du code** : chaque notion est testée en Python.
+- **Léger** : peu d'images, pas de vidéo hébergée, PDF téléchargeables.
+- **Libre** : tu peux copier, adapter et partager, selon la licence CC BY-SA 4.0.
+
+## Participer
+
+Une faute, un exercice à ajouter, un chapitre à écrire ? Lis la page [Contribuer](contribuer.qmd).

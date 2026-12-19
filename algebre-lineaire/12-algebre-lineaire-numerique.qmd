@@ -1,0 +1,38 @@
+---
+title: "Chapitre 12 : Algèbre linéaire numérique"
+subtitle: "L3 à M1 · environ 6 h · Prérequis : chapitres 1 et 11"
+jupyter: python3
+---
+
+::: {.callout-note title="Chapitre à rédiger"}
+Ce chapitre est un squelette. Pour l'écrire, copie la structure du [chapitre 1](01-systemes-lineaires.qmd) et du [modèle de fiche](https://github.com/VOTRE-NOM/maths-libre/blob/main/modele/modele-fiche.qmd), puis lis la page [Contribuer](../contribuer.qmd).
+:::
+
+## Objectifs
+
+- Comprendre la factorisation LU et le conditionnement
+- Appliquer l'algèbre linéaire à PageRank et à la programmation linéaire
+
+## Cours
+
+*À rédiger.*
+
+## Exemples
+
+*À rédiger.*
+
+## Exercices
+
+*À rédiger : 3 exercices (★, ★★, ★★★) avec corrigés dans des blocs `<details>`.*
+
+## Erreurs fréquentes
+
+*À rédiger.*
+
+## Mini-projet Python
+
+*Idée : Implémenter PageRank par la méthode de la puissance.*
+
+## Pour aller plus loin
+
+Voir la page [Ressources](../ressources/index.qmd).

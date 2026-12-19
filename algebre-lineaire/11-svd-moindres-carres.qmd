@@ -1,0 +1,38 @@
+---
+title: "Chapitre 11 : SVD et moindres carrés"
+subtitle: "L3 à M1 · environ 6 h · Prérequis : chapitre 9"
+jupyter: python3
+---
+
+::: {.callout-note title="Chapitre à rédiger"}
+Ce chapitre est un squelette. Pour l'écrire, copie la structure du [chapitre 1](01-systemes-lineaires.qmd) et du [modèle de fiche](https://github.com/VOTRE-NOM/maths-libre/blob/main/modele/modele-fiche.qmd), puis lis la page [Contribuer](../contribuer.qmd).
+:::
+
+## Objectifs
+
+- Calculer et interpréter la décomposition en valeurs singulières
+- Résoudre un problème de moindres carrés
+
+## Cours
+
+*À rédiger.*
+
+## Exemples
+
+*À rédiger.*
+
+## Exercices
+
+*À rédiger : 3 exercices (★, ★★, ★★★) avec corrigés dans des blocs `<details>`.*
+
+## Erreurs fréquentes
+
+*À rédiger.*
+
+## Mini-projet Python
+
+*Idée : Régression linéaire et compression d'image par SVD.*
+
+## Pour aller plus loin
+
+Voir la page [Ressources](../ressources/index.qmd).

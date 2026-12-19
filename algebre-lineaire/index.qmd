@@ -1,0 +1,48 @@
+---
+title: "Parcours d'algèbre linéaire"
+subtitle: "Du pivot de Gauss à la SVD"
+---
+
+## Prérequis
+
+- Calcul algébrique (fractions, développements, factorisations)
+- Ensembles et applications (injectivité, surjectivité)
+- Nombres complexes et polynômes (pour les chapitres 7 et suivants)
+- Raisonnement : implication, équivalence, récurrence
+
+## Plan du parcours
+
+### Niveau 1 : L1
+
+| Chapitre | Objectif principal |
+|---|---|
+| [1. Systèmes linéaires](01-systemes-lineaires.qmd) | Résoudre et discuter un système avec le pivot de Gauss |
+| [2. Calcul matriciel](02-calcul-matriciel.qmd) | Produit, inverse, transposée |
+| [3. Espaces vectoriels](03-espaces-vectoriels.qmd) | Sous-espaces, combinaisons linéaires |
+| [4. Bases et dimension](04-bases-et-dimension.qmd) | Familles libres, génératrices, dimension |
+| [5. Applications linéaires](05-applications-lineaires.qmd) | Noyau, image, théorème du rang |
+| [6. Déterminants](06-determinants.qmd) | Calcul, propriétés, inversibilité |
+
+### Niveau 2 : L2
+
+| Chapitre | Objectif principal |
+|---|---|
+| [7. Diagonalisation](07-diagonalisation.qmd) | Valeurs et vecteurs propres |
+| [8. Espaces euclidiens](08-espaces-euclidiens.qmd) | Orthogonalité, Gram-Schmidt |
+| [9. Théorème spectral](09-theoreme-spectral.qmd) | Matrices symétriques |
+
+### Niveau 3 : L3 à M1
+
+| Chapitre | Objectif principal |
+|---|---|
+| [10. Trigonalisation et Jordan](10-trigonalisation-jordan.qmd) | Polynôme minimal, Cayley-Hamilton |
+| [11. SVD et moindres carrés](11-svd-moindres-carres.qmd) | Décomposition en valeurs singulières, régression |
+| [12. Algèbre linéaire numérique](12-algebre-lineaire-numerique.qmd) | LU, conditionnement, PageRank |
+
+::: {.callout-note title="État d'avancement"}
+Le chapitre 1 est rédigé et sert de modèle. Les autres sont à écrire : voir la page [Contribuer](../contribuer.qmd).
+:::
+
+## Ressources de référence pour tout le parcours
+
+Les ressources détaillées sont dans la page [Ressources](../ressources/index.qmd).

@@ -1,0 +1,27 @@
+---
+title: "Formules à retenir"
+subtitle: "Page imprimable"
+---
+
+## Systèmes et matrices
+
+- $AX=B$ : forme matricielle d'un système linéaire.
+- $(AB)^{T}=B^{T}A^{T}$ et $(AB)^{-1}=B^{-1}A^{-1}$.
+- $AB\neq BA$ en général.
+
+## Dimension et rang
+
+- Théorème du rang : $\dim E=\dim\ker f+\operatorname{rg} f$.
+- $\operatorname{rg} A=\operatorname{rg} A^{T}$.
+
+## Déterminants
+
+- $\det(AB)=\det A\cdot\det B$.
+- $A$ inversible $\iff \det A\neq 0$.
+
+## Valeurs propres
+
+- $\chi_A(\lambda)=\det(A-\lambda I)$.
+- $\operatorname{tr} A=\sum\lambda_i$ et $\det A=\prod\lambda_i$.
+
+*Complète cette page au fil des chapitres.*

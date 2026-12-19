@@ -1,0 +1,80 @@
+---
+title: "Chapitre N : Titre du chapitre"
+subtitle: "Niveau · durée estimée · Prérequis : chapitres …"
+jupyter: python3
+---
+
+<!--
+MODÈLE DE FICHE : copie ce fichier dans algebre-lineaire/ (ou un autre parcours),
+renomme-le NN-titre-court.qmd et remplis chaque section.
+Ne copie JAMAIS de texte provenant d'une source sous licence NC (Exo7, MIT OCW...) :
+écris avec tes propres mots et mets un lien.
+-->
+
+## Objectifs
+
+- Savoir …
+- Savoir …
+
+## Cours
+
+::: {.callout-note title="Définition"}
+…
+:::
+
+::: {.callout-tip title="Théorème"}
+…
+:::
+
+::: {.callout-important title="Preuve (idée)"}
+…
+:::
+
+## Exemples
+
+## Exercices
+
+**Exercice 1 (★)** …
+
+<details><summary>Corrigé</summary>
+
+…
+
+</details>
+
+**Exercice 2 (★★)** …
+
+<details><summary>Corrigé</summary>
+
+…
+
+</details>
+
+**Exercice 3 (★★★)** …
+
+<details><summary>Corrigé</summary>
+
+…
+
+</details>
+
+## Erreurs fréquentes
+
+::: {.callout-warning title="À éviter"}
+- …
+:::
+
+## Mini-projet Python
+
+```{python}
+import numpy as np
+# Code court, commenté, reproductible
+```
+
+## Pour aller plus loin
+
+- **Cours** : titre, auteur, lien (licence : …)
+- **Vidéo** : titre, auteur, lien
+- **Exercices** : titre, auteur, lien
+
+*Dernière vérification des liens : AAAA-MM-JJ*
