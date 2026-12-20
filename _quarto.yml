@@ -8,8 +8,8 @@ website:
   title: "Maths Libre"
   description: "Apprendre les mathématiques pas à pas, gratuitement. Du L1 au Master."
   # À remplacer par ton adresse GitHub Pages et ton dépôt
-  site-url: "https://VOTRE-NOM.github.io/maths-libre"
-  repo-url: "https://github.com/VOTRE-NOM/maths-libre"
+  site-url: "https://math-libre.github.io/maths-libre"
+  repo-url: "https://github.com/TifaniohMF/math-libre"
   repo-actions: [edit, issue]
   back-to-top-navigation: true
   page-navigation: true

@@ -4,35 +4,169 @@ subtitle: "L1 · environ 4 h · Prérequis : chapitre 1"
 jupyter: python3
 ---
 
-::: {.callout-note title="Chapitre à rédiger"}
-Ce chapitre est un squelette. Pour l'écrire, copie la structure du [chapitre 1](01-systemes-lineaires.qmd) et du [modèle de fiche](https://github.com/VOTRE-NOM/maths-libre/blob/main/modele/modele-fiche.qmd), puis lis la page [Contribuer](../contribuer.qmd).
-:::
-
 ## Objectifs
 
-- Effectuer somme, produit et transposition de matrices
-- Calculer l'inverse d'une matrice par le pivot
+À la fin de ce chapitre, tu sais :
+
+- additionner, multiplier par un scalaire, multiplier et transposer des matrices ;
+- reconnaître quand un produit est défini et quelle est la taille du résultat ;
+- décider si une matrice est inversible et calculer son inverse par le pivot ;
+- éviter les pièges de la non-commutativité.
 
 ## Cours
 
-*À rédiger.*
+### Opérations de base
 
-## Exemples
+Une matrice $A=(a_{ij})$ de taille $n\times p$ a $n$ lignes et $p$ colonnes. La somme et la multiplication par un scalaire se font terme à terme (matrices de même taille).
 
-*À rédiger.*
+::: {.callout-note title="Définition : produit matriciel"}
+Si $A$ est de taille $n\times p$ et $B$ de taille $p\times q$, le produit $AB$ est la matrice $n\times q$ dont le coefficient d'indices $(i,j)$ est
+$$
+(AB)_{ij}=\sum_{k=1}^{p}a_{ik}\,b_{kj}.
+$$
+:::
+
+Le nombre de **colonnes de $A$** doit être égal au nombre de **lignes de $B$**. Le système du chapitre 1 s'écrit alors $AX=B$ : c'est un produit matriciel.
+
+### Propriétés
+
+Quand les produits sont définis :
+
+- $(AB)C=A(BC)$ (associativité) ;
+- $A(B+C)=AB+AC$ (distributivité) ;
+- $AI=IA=A$, où $I$ est la matrice identité ;
+- $(AB)^{T}=B^{T}A^{T}$.
+
+::: {.callout-warning title="Attention"}
+En général, $AB\neq BA$, et $AB=0$ n'implique pas $A=0$ ou $B=0$.
+:::
+
+### Matrices inversibles
+
+::: {.callout-note title="Définition"}
+Une matrice carrée $A$ de taille $n$ est **inversible** s'il existe une matrice $A^{-1}$ telle que $AA^{-1}=A^{-1}A=I_n$.
+:::
+
+::: {.callout-tip title="Théorème"}
+Si $A$ et $B$ sont inversibles, alors $AB$ l'est et $(AB)^{-1}=B^{-1}A^{-1}$ (l'ordre s'inverse).
+:::
+
+### Calcul de l'inverse par le pivot
+
+On écrit la matrice augmentée $[\,A\mid I\,]$ et on applique les opérations élémentaires du chapitre 1. Si $A$ peut être transformée en $I$, alors la partie droite devient $A^{-1}$ :
+$$
+[\,A\mid I\,]\;\longrightarrow\;[\,I\mid A^{-1}\,].
+$$
+Si un pivot manque (une ligne de zéros apparaît à gauche), $A$ n'est pas inversible.
+
+Pour une matrice $2\times2$, il existe aussi une formule : si $ad-bc\neq0$,
+$$
+\begin{pmatrix}a&b\\c&d\end{pmatrix}^{-1}=\frac{1}{ad-bc}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}.
+$$
+
+## Exemple résolu
+
+Calculons l'inverse de $A=\begin{pmatrix}1&1\\1&2\end{pmatrix}$ par le pivot.
+
+$$
+\left(\begin{array}{cc|cc}1&1&1&0\\1&2&0&1\end{array}\right)
+\xrightarrow{L_2\leftarrow L_2-L_1}
+\left(\begin{array}{cc|cc}1&1&1&0\\0&1&-1&1\end{array}\right)
+\xrightarrow{L_1\leftarrow L_1-L_2}
+\left(\begin{array}{cc|cc}1&0&2&-1\\0&1&-1&1\end{array}\right)
+$$
+
+Donc $A^{-1}=\begin{pmatrix}2&-1\\-1&1\end{pmatrix}$. On vérifie : $AA^{-1}=\begin{pmatrix}2-1&-1+1\\2-2&-1+2\end{pmatrix}=I$.
 
 ## Exercices
 
-*À rédiger : 3 exercices (★, ★★, ★★★) avec corrigés dans des blocs `<details>`.*
+**Exercice 1 (★)** Soit $A=\begin{pmatrix}1&2\\0&1\end{pmatrix}$ et $B=\begin{pmatrix}1&0\\3&1\end{pmatrix}$. Calculer $AB$ et $BA$. Que constate-t-on ?
+
+<details><summary>Corrigé</summary>
+
+$$
+AB=\begin{pmatrix}1\cdot1+2\cdot3&1\cdot0+2\cdot1\\0\cdot1+1\cdot3&0\cdot0+1\cdot1\end{pmatrix}=\begin{pmatrix}7&2\\3&1\end{pmatrix},
+\qquad
+BA=\begin{pmatrix}1&2\\3&7\end{pmatrix}.
+$$
+
+On constate que $AB\neq BA$ : le produit matriciel n'est pas commutatif.
+
+</details>
+
+**Exercice 2 (★★)** Montrer que $A=\begin{pmatrix}1&2\\3&4\end{pmatrix}$ est inversible et calculer $A^{-1}$.
+
+<details><summary>Corrigé</summary>
+
+Ici $ad-bc=1\cdot4-2\cdot3=-2\neq0$, donc $A$ est inversible, et
+$$
+A^{-1}=\frac{1}{-2}\begin{pmatrix}4&-2\\-3&1\end{pmatrix}=\begin{pmatrix}-2&1\\\tfrac32&-\tfrac12\end{pmatrix}.
+$$
+
+Vérification : $AA^{-1}=\begin{pmatrix}-2+3&1-1\\-6+6&3-2\end{pmatrix}=I$.
+
+</details>
+
+**Exercice 3 (★★)** Soit $A$ une matrice carrée telle que $A^2-3A+2I=0$. Montrer que $A$ est inversible et exprimer $A^{-1}$ en fonction de $A$.
+
+<details><summary>Corrigé</summary>
+
+De $A^2-3A+2I=0$, on tire $A^2-3A=-2I$, soit $A(A-3I)=-2I$.
+En divisant par $-2$ : $A\cdot\Bigl(\tfrac{3I-A}{2}\Bigr)=I$.
+Comme $A$ commute avec $3I-A$, on a aussi $\bigl(\tfrac{3I-A}{2}\bigr)A=I$. Donc $A$ est inversible et
+$$
+A^{-1}=\frac{3I-A}{2}.
+$$
+
+</details>
 
 ## Erreurs fréquentes
 
-*À rédiger.*
+::: {.callout-warning title="À éviter"}
+- Croire que $AB=BA$. Conséquence : $(A+B)^2\neq A^2+2AB+B^2$ en général (le bon développement est $A^2+AB+BA+B^2$).
+- Écrire $(AB)^{-1}=A^{-1}B^{-1}$ : l'ordre doit s'inverser, $(AB)^{-1}=B^{-1}A^{-1}$.
+- Écrire $(AB)^{T}=A^{T}B^{T}$ : là aussi, $(AB)^{T}=B^{T}A^{T}$.
+- Multiplier terme à terme au lieu de faire le produit « lignes par colonnes ».
+- Penser que $AB=0$ entraîne $A=0$ ou $B=0$ : par exemple $\begin{pmatrix}0&1\\0&0\end{pmatrix}^2=0$.
+- Vouloir inverser une matrice non carrée ou dont un pivot manque.
+:::
 
-## Mini-projet Python
+## Mini-projet Python : inverser une matrice par le pivot
 
-*Idée : Inversion d'une matrice avec NumPy et vérification de A @ A^-1.*
+```{python}
+import numpy as np
+
+def inverse(A, tol=1e-12):
+    """Inverse de A par Gauss-Jordan sur [A | I]. Lève une erreur si A n'est pas inversible."""
+    A = np.array(A, dtype=float)
+    n = A.shape[0]
+    M = np.hstack([A, np.eye(n)])
+    for col in range(n):
+        p = col + np.argmax(np.abs(M[col:, col]))   # pivot partiel
+        if abs(M[p, col]) < tol:
+            raise ValueError("Matrice non inversible")
+        M[[col, p]] = M[[p, col]]
+        M[col] /= M[col, col]
+        for i in range(n):
+            if i != col:
+                M[i] -= M[i, col] * M[col]
+    return M[:, n:]
+
+A = [[1, 2], [3, 4]]
+Ainv = inverse(A)
+print(Ainv)
+print("A @ Ainv ≈ I ?", np.allclose(np.array(A) @ Ainv, np.eye(2)))
+print("Comparaison avec NumPy :", np.allclose(Ainv, np.linalg.inv(A)))
+```
+
+**À faire :**
+
+1. Teste ta fonction sur la matrice de l'exemple résolu, puis sur une matrice $3\times3$ de ton choix.
+2. Teste $\begin{pmatrix}1&2\\2&4\end{pmatrix}$ : pourquoi obtient-on une erreur ?
+3. Vérifie numériquement que $(AB)^{-1}=B^{-1}A^{-1}$ avec deux matrices aléatoires `np.random.default_rng(0).random((3, 3))`.
 
 ## Pour aller plus loin
 
-Voir la page [Ressources](../ressources/index.qmd).
+- **Cours** : Exo7, « Algèbre linéaire », chapitre sur le calcul matriciel (voir la page [Ressources](../ressources/index.qmd)).
+- **Vidéo** : 3Blue1Brown, « Essence of linear algebra » (produit matriciel et composition de transformations).
+- **Exercices** : fiches d'exercices d'Exo7 sur les matrices.

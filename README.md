@@ -21,18 +21,13 @@ maths-libre/
 └── .github/               modèles d'issues, PR et déploiement automatique
 ```
 
-## Installation (Linux)
+## Installation local (Linux)
 
 1. Installer Quarto : télécharger le `.deb` sur <https://quarto.org>, puis `sudo dpkg -i quarto-*.deb`
 2. Installer les dépendances Python : `pip install -r requirements.txt`
 3. (PDF) `quarto install tinytex`
 4. Prévisualiser : `quarto preview`
 5. Construire : `quarto render`
-
-## Déploiement
-
-Le site est publié sur GitHub Pages à chaque `push` sur `main` (voir `.github/workflows/publish.yml`).
-Il faut activer GitHub Pages sur la branche `gh-pages` dans les réglages du dépôt (Settings, puis Pages).
 
 ## Contribuer
 

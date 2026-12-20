@@ -5,6 +5,7 @@ Notebooks Python associés aux chapitres. Code sous licence MIT.
 | Notebook | Chapitre |
 |---|---|
 | `01_pivot_de_gauss.ipynb` | 1. Systèmes linéaires |
+| `02_inverse_matrice.ipynb` | 2. Calcul matriciel |
 
 ## Lancer un notebook
 
