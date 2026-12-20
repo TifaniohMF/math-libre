@@ -39,6 +39,10 @@ jobs:
             git rm -rf . > /dev/null
             git commit --allow-empty -m "Initialise la branche gh-pages"
             git push origin gh-pages
+            # Libère la branche pour que Quarto puisse l'utiliser ensuite
+            cd "$GITHUB_WORKSPACE"
+            git worktree remove --force /tmp/ghp-init
+            git branch -D gh-pages
           else
             echo "La branche gh-pages existe déjà."
           fi
