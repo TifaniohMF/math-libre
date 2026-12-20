@@ -1,0 +1,1449 @@
+[
+  {
+    "objectID": "ressources/index.html",
+    "href": "ressources/index.html",
+    "title": "Ressources gratuites",
+    "section": "",
+    "text": "AvertissementLiens à vérifier\n\n\n\nLes liens peuvent changer. Si l’un d’eux ne fonctionne plus, ouvre une issue sur le dépôt. Chaque ressource indique sa licence quand elle est connue. Ne copie dans ce site que les contenus dont la licence l’autorise."
+  },
+  {
+    "objectID": "ressources/index.html#cours-en-français",
+    "href": "ressources/index.html#cours-en-français",
+    "title": "Ressources gratuites",
+    "section": "Cours en français",
+    "text": "Cours en français\n\n\n\n\n\n\n\n\nRessource\nNiveau\nRemarque\n\n\n\n\nExo7, « Algèbre linéaire » (exo7.emath.fr)\nL1 à L2\nCours PDF, vidéos et exercices corrigés. Licence CC BY-NC-SA : lien seulement.\n\n\nBibmath (bibmath.net)\nL1 à L3\nCours et exercices. À vérifier : licence."
+  },
+  {
+    "objectID": "ressources/index.html#cours-en-anglais",
+    "href": "ressources/index.html#cours-en-anglais",
+    "title": "Ressources gratuites",
+    "section": "Cours en anglais",
+    "text": "Cours en anglais\n\n\n\n\n\n\n\n\nRessource\nNiveau\nRemarque\n\n\n\n\nMIT OpenCourseWare 18.06 (G. Strang)\nL1 à L2\nVidéos et devoirs. Licence CC BY-NC-SA.\n\n\nInteractive Linear Algebra (Margalit, Rabinoff)\nL1\nLivre libre et interactif.\n\n\nLinear Algebra (J. Hefferon)\nL1\nLivre PDF libre avec corrigés. À vérifier : licence exacte.\n\n\nMathematics for Machine Learning (mml-book.com)\nL3 à M1\nPDF gratuit, lien avec le ML."
+  },
+  {
+    "objectID": "ressources/index.html#vidéos",
+    "href": "ressources/index.html#vidéos",
+    "title": "Ressources gratuites",
+    "section": "Vidéos",
+    "text": "Vidéos\n\n\n\n\n\n\n\nRessource\nRemarque\n\n\n\n\n3Blue1Brown, « Essence of linear algebra »\nIntuition géométrique. Sous-titres français à vérifier.\n\n\nVidéos d’Exo7 (YouTube)\nCourtes, en français.\n\n\n\n\n\n\n\n\n\nAstuceConnexion limitée\n\n\n\nPrivilégie les textes et les notebooks. Pour les vidéos, choisis la qualité 144p ou 240p et télécharge-les depuis un wifi universitaire quand c’est possible, dans le respect des conditions d’utilisation."
+  },
+  {
+    "objectID": "ressources/index.html#outils-interactifs",
+    "href": "ressources/index.html#outils-interactifs",
+    "title": "Ressources gratuites",
+    "section": "Outils interactifs",
+    "text": "Outils interactifs\n\nImmersive Linear Algebra (immersivemath.com) : visualisations en 3D.\nLibreTexts (libretexts.org) : manuels libres en anglais."
+  },
+  {
+    "objectID": "ressources/index.html#proposer-une-ressource",
+    "href": "ressources/index.html#proposer-une-ressource",
+    "title": "Ressources gratuites",
+    "section": "Proposer une ressource",
+    "text": "Proposer une ressource\nOuvre une issue avec : titre, auteur, lien, licence, niveau, et pourquoi elle est utile."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Maths Libre",
+    "section": "",
+    "text": "Un site gratuit, léger et open source pour apprendre les mathématiques, du L1 au Master. Chaque chapitre associe un cours, des exercices corrigés, un notebook Python et une sélection de ressources libres."
+  },
+  {
+    "objectID": "index.html#commencer",
+    "href": "index.html#commencer",
+    "title": "Maths Libre",
+    "section": "Commencer",
+    "text": "Commencer\n\n\n\n\n\n\nAstucePremier parcours : algèbre linéaire\n\n\n\nDe la résolution d’un système d’équations à la décomposition en valeurs singulières. Ouvrir le parcours"
+  },
+  {
+    "objectID": "index.html#comment-ça-marche",
+    "href": "index.html#comment-ça-marche",
+    "title": "Maths Libre",
+    "section": "Comment ça marche",
+    "text": "Comment ça marche\n\nLis la fiche de cours du chapitre.\nCherche les exercices avant de regarder le corrigé.\nLance le notebook Python pour voir la notion en action.\nComplète avec les ressources externes (cours, vidéos, exercices) du chapitre."
+  },
+  {
+    "objectID": "index.html#pourquoi-ce-site",
+    "href": "index.html#pourquoi-ce-site",
+    "title": "Maths Libre",
+    "section": "Pourquoi ce site",
+    "text": "Pourquoi ce site\n\nUn fil conducteur du L1 au Master, au lieu d’un découpage par niveau.\nDu code : chaque notion est testée en Python.\nLéger : peu d’images, pas de vidéo hébergée, PDF téléchargeables.\nLibre : tu peux copier, adapter et partager, selon la licence CC BY-SA 4.0."
+  },
+  {
+    "objectID": "index.html#participer",
+    "href": "index.html#participer",
+    "title": "Maths Libre",
+    "section": "Participer",
+    "text": "Participer\nUne faute, un exercice à ajouter, un chapitre à écrire ? Lis la page Contribuer."
+  },
+  {
+    "objectID": "formules.html",
+    "href": "formules.html",
+    "title": "Formules à retenir",
+    "section": "",
+    "text": "AX=B : forme matricielle d’un système linéaire.\n(AB)^{T}=B^{T}A^{T} et (AB)^{-1}=B^{-1}A^{-1}.\nAB\\neq BA en général.",
+    "crumbs": [
+      "Parcours",
+      "Formules à retenir"
+    ]
+  },
+  {
+    "objectID": "formules.html#systèmes-et-matrices",
+    "href": "formules.html#systèmes-et-matrices",
+    "title": "Formules à retenir",
+    "section": "",
+    "text": "AX=B : forme matricielle d’un système linéaire.\n(AB)^{T}=B^{T}A^{T} et (AB)^{-1}=B^{-1}A^{-1}.\nAB\\neq BA en général.",
+    "crumbs": [
+      "Parcours",
+      "Formules à retenir"
+    ]
+  },
+  {
+    "objectID": "formules.html#dimension-et-rang",
+    "href": "formules.html#dimension-et-rang",
+    "title": "Formules à retenir",
+    "section": "Dimension et rang",
+    "text": "Dimension et rang\n\nThéorème du rang : \\dim E=\\dim\\ker f+\\operatorname{rg} f.\n\\operatorname{rg} A=\\operatorname{rg} A^{T}.",
+    "crumbs": [
+      "Parcours",
+      "Formules à retenir"
+    ]
+  },
+  {
+    "objectID": "formules.html#déterminants",
+    "href": "formules.html#déterminants",
+    "title": "Formules à retenir",
+    "section": "Déterminants",
+    "text": "Déterminants\n\n\\det(AB)=\\det A\\cdot\\det B.\nA inversible \\iff \\det A\\neq 0.",
+    "crumbs": [
+      "Parcours",
+      "Formules à retenir"
+    ]
+  },
+  {
+    "objectID": "formules.html#valeurs-propres",
+    "href": "formules.html#valeurs-propres",
+    "title": "Formules à retenir",
+    "section": "Valeurs propres",
+    "text": "Valeurs propres\n\n\\chi_A(\\lambda)=\\det(A-\\lambda I).\n\\operatorname{tr} A=\\sum\\lambda_i et \\det A=\\prod\\lambda_i.\n\nComplète cette page au fil des chapitres.",
+    "crumbs": [
+      "Parcours",
+      "Formules à retenir"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/index.html",
+    "href": "algebre-lineaire/index.html",
+    "title": "Parcours d’algèbre linéaire",
+    "section": "",
+    "text": "Calcul algébrique (fractions, développements, factorisations)\nEnsembles et applications (injectivité, surjectivité)\nNombres complexes et polynômes (pour les chapitres 7 et suivants)\nRaisonnement : implication, équivalence, récurrence",
+    "crumbs": [
+      "Parcours",
+      "Parcours d'algèbre linéaire"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/index.html#prérequis",
+    "href": "algebre-lineaire/index.html#prérequis",
+    "title": "Parcours d’algèbre linéaire",
+    "section": "",
+    "text": "Calcul algébrique (fractions, développements, factorisations)\nEnsembles et applications (injectivité, surjectivité)\nNombres complexes et polynômes (pour les chapitres 7 et suivants)\nRaisonnement : implication, équivalence, récurrence",
+    "crumbs": [
+      "Parcours",
+      "Parcours d'algèbre linéaire"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/index.html#plan-du-parcours",
+    "href": "algebre-lineaire/index.html#plan-du-parcours",
+    "title": "Parcours d’algèbre linéaire",
+    "section": "Plan du parcours",
+    "text": "Plan du parcours\n\nNiveau 1 : L1\n\n\n\nChapitre\nObjectif principal\n\n\n\n\n1. Systèmes linéaires\nRésoudre et discuter un système avec le pivot de Gauss\n\n\n2. Calcul matriciel\nProduit, inverse, transposée\n\n\n3. Espaces vectoriels\nSous-espaces, combinaisons linéaires\n\n\n4. Bases et dimension\nFamilles libres, génératrices, dimension\n\n\n5. Applications linéaires\nNoyau, image, théorème du rang\n\n\n6. Déterminants\nCalcul, propriétés, inversibilité\n\n\n\n\n\nNiveau 2 : L2\n\n\n\nChapitre\nObjectif principal\n\n\n\n\n7. Diagonalisation\nValeurs et vecteurs propres\n\n\n8. Espaces euclidiens\nOrthogonalité, Gram-Schmidt\n\n\n9. Théorème spectral\nMatrices symétriques\n\n\n\n\n\nNiveau 3 : L3 à M1\n\n\n\nChapitre\nObjectif principal\n\n\n\n\n10. Trigonalisation et Jordan\nPolynôme minimal, Cayley-Hamilton\n\n\n11. SVD et moindres carrés\nDécomposition en valeurs singulières, régression\n\n\n12. Algèbre linéaire numérique\nLU, conditionnement, PageRank\n\n\n\n\n\n\n\n\n\nNoteÉtat d’avancement\n\n\n\nLes chapitres 1 et 2 sont rédigés et servent de modèle. Les autres sont à écrire : voir la page Contribuer.",
+    "crumbs": [
+      "Parcours",
+      "Parcours d'algèbre linéaire"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/index.html#ressources-de-référence-pour-tout-le-parcours",
+    "href": "algebre-lineaire/index.html#ressources-de-référence-pour-tout-le-parcours",
+    "title": "Parcours d’algèbre linéaire",
+    "section": "Ressources de référence pour tout le parcours",
+    "text": "Ressources de référence pour tout le parcours\nLes ressources détaillées sont dans la page Ressources.",
+    "crumbs": [
+      "Parcours",
+      "Parcours d'algèbre linéaire"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/11-svd-moindres-carres.html",
+    "href": "algebre-lineaire/11-svd-moindres-carres.html",
+    "title": "Chapitre 11 : SVD et moindres carrés",
+    "section": "",
+    "text": "NoteChapitre à rédiger\n\n\n\nCe chapitre est un squelette. Pour l’écrire, copie la structure du chapitre 1 et du modèle de fiche, puis lis la page Contribuer.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 11 : SVD et moindres carrés"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/11-svd-moindres-carres.html#objectifs",
+    "href": "algebre-lineaire/11-svd-moindres-carres.html#objectifs",
+    "title": "Chapitre 11 : SVD et moindres carrés",
+    "section": "Objectifs",
+    "text": "Objectifs\n\nCalculer et interpréter la décomposition en valeurs singulières\nRésoudre un problème de moindres carrés",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 11 : SVD et moindres carrés"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/11-svd-moindres-carres.html#cours",
+    "href": "algebre-lineaire/11-svd-moindres-carres.html#cours",
+    "title": "Chapitre 11 : SVD et moindres carrés",
+    "section": "Cours",
+    "text": "Cours\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 11 : SVD et moindres carrés"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/11-svd-moindres-carres.html#exemples",
+    "href": "algebre-lineaire/11-svd-moindres-carres.html#exemples",
+    "title": "Chapitre 11 : SVD et moindres carrés",
+    "section": "Exemples",
+    "text": "Exemples\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 11 : SVD et moindres carrés"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/11-svd-moindres-carres.html#exercices",
+    "href": "algebre-lineaire/11-svd-moindres-carres.html#exercices",
+    "title": "Chapitre 11 : SVD et moindres carrés",
+    "section": "Exercices",
+    "text": "Exercices\nÀ rédiger : 3 exercices (★, ★★, ★★★) avec corrigés dans des blocs &lt;details&gt;.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 11 : SVD et moindres carrés"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/11-svd-moindres-carres.html#erreurs-fréquentes",
+    "href": "algebre-lineaire/11-svd-moindres-carres.html#erreurs-fréquentes",
+    "title": "Chapitre 11 : SVD et moindres carrés",
+    "section": "Erreurs fréquentes",
+    "text": "Erreurs fréquentes\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 11 : SVD et moindres carrés"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/11-svd-moindres-carres.html#mini-projet-python",
+    "href": "algebre-lineaire/11-svd-moindres-carres.html#mini-projet-python",
+    "title": "Chapitre 11 : SVD et moindres carrés",
+    "section": "Mini-projet Python",
+    "text": "Mini-projet Python\nIdée : Régression linéaire et compression d’image par SVD.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 11 : SVD et moindres carrés"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/11-svd-moindres-carres.html#pour-aller-plus-loin",
+    "href": "algebre-lineaire/11-svd-moindres-carres.html#pour-aller-plus-loin",
+    "title": "Chapitre 11 : SVD et moindres carrés",
+    "section": "Pour aller plus loin",
+    "text": "Pour aller plus loin\nVoir la page Ressources.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 11 : SVD et moindres carrés"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/09-theoreme-spectral.html",
+    "href": "algebre-lineaire/09-theoreme-spectral.html",
+    "title": "Chapitre 9 : Théorème spectral",
+    "section": "",
+    "text": "NoteChapitre à rédiger\n\n\n\nCe chapitre est un squelette. Pour l’écrire, copie la structure du chapitre 1 et du modèle de fiche, puis lis la page Contribuer.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 9 : Théorème spectral"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/09-theoreme-spectral.html#objectifs",
+    "href": "algebre-lineaire/09-theoreme-spectral.html#objectifs",
+    "title": "Chapitre 9 : Théorème spectral",
+    "section": "Objectifs",
+    "text": "Objectifs\n\nÉnoncer et utiliser le théorème spectral\nDiagonaliser une matrice symétrique en base orthonormée",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 9 : Théorème spectral"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/09-theoreme-spectral.html#cours",
+    "href": "algebre-lineaire/09-theoreme-spectral.html#cours",
+    "title": "Chapitre 9 : Théorème spectral",
+    "section": "Cours",
+    "text": "Cours\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 9 : Théorème spectral"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/09-theoreme-spectral.html#exemples",
+    "href": "algebre-lineaire/09-theoreme-spectral.html#exemples",
+    "title": "Chapitre 9 : Théorème spectral",
+    "section": "Exemples",
+    "text": "Exemples\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 9 : Théorème spectral"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/09-theoreme-spectral.html#exercices",
+    "href": "algebre-lineaire/09-theoreme-spectral.html#exercices",
+    "title": "Chapitre 9 : Théorème spectral",
+    "section": "Exercices",
+    "text": "Exercices\nÀ rédiger : 3 exercices (★, ★★, ★★★) avec corrigés dans des blocs &lt;details&gt;.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 9 : Théorème spectral"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/09-theoreme-spectral.html#erreurs-fréquentes",
+    "href": "algebre-lineaire/09-theoreme-spectral.html#erreurs-fréquentes",
+    "title": "Chapitre 9 : Théorème spectral",
+    "section": "Erreurs fréquentes",
+    "text": "Erreurs fréquentes\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 9 : Théorème spectral"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/09-theoreme-spectral.html#mini-projet-python",
+    "href": "algebre-lineaire/09-theoreme-spectral.html#mini-projet-python",
+    "title": "Chapitre 9 : Théorème spectral",
+    "section": "Mini-projet Python",
+    "text": "Mini-projet Python\nIdée : Analyse en composantes principales à la main.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 9 : Théorème spectral"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/09-theoreme-spectral.html#pour-aller-plus-loin",
+    "href": "algebre-lineaire/09-theoreme-spectral.html#pour-aller-plus-loin",
+    "title": "Chapitre 9 : Théorème spectral",
+    "section": "Pour aller plus loin",
+    "text": "Pour aller plus loin\nVoir la page Ressources.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 9 : Théorème spectral"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/07-diagonalisation.html",
+    "href": "algebre-lineaire/07-diagonalisation.html",
+    "title": "Chapitre 7 : Valeurs propres et diagonalisation",
+    "section": "",
+    "text": "NoteChapitre à rédiger\n\n\n\nCe chapitre est un squelette. Pour l’écrire, copie la structure du chapitre 1 et du modèle de fiche, puis lis la page Contribuer.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 7 : Valeurs propres et diagonalisation"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/07-diagonalisation.html#objectifs",
+    "href": "algebre-lineaire/07-diagonalisation.html#objectifs",
+    "title": "Chapitre 7 : Valeurs propres et diagonalisation",
+    "section": "Objectifs",
+    "text": "Objectifs\n\nCalculer valeurs propres, vecteurs propres et sous-espaces propres\nDiagonaliser une matrice et calculer ses puissances",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 7 : Valeurs propres et diagonalisation"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/07-diagonalisation.html#cours",
+    "href": "algebre-lineaire/07-diagonalisation.html#cours",
+    "title": "Chapitre 7 : Valeurs propres et diagonalisation",
+    "section": "Cours",
+    "text": "Cours\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 7 : Valeurs propres et diagonalisation"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/07-diagonalisation.html#exemples",
+    "href": "algebre-lineaire/07-diagonalisation.html#exemples",
+    "title": "Chapitre 7 : Valeurs propres et diagonalisation",
+    "section": "Exemples",
+    "text": "Exemples\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 7 : Valeurs propres et diagonalisation"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/07-diagonalisation.html#exercices",
+    "href": "algebre-lineaire/07-diagonalisation.html#exercices",
+    "title": "Chapitre 7 : Valeurs propres et diagonalisation",
+    "section": "Exercices",
+    "text": "Exercices\nÀ rédiger : 3 exercices (★, ★★, ★★★) avec corrigés dans des blocs &lt;details&gt;.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 7 : Valeurs propres et diagonalisation"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/07-diagonalisation.html#erreurs-fréquentes",
+    "href": "algebre-lineaire/07-diagonalisation.html#erreurs-fréquentes",
+    "title": "Chapitre 7 : Valeurs propres et diagonalisation",
+    "section": "Erreurs fréquentes",
+    "text": "Erreurs fréquentes\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 7 : Valeurs propres et diagonalisation"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/07-diagonalisation.html#mini-projet-python",
+    "href": "algebre-lineaire/07-diagonalisation.html#mini-projet-python",
+    "title": "Chapitre 7 : Valeurs propres et diagonalisation",
+    "section": "Mini-projet Python",
+    "text": "Mini-projet Python\nIdée : Puissances de matrices et suites récurrentes.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 7 : Valeurs propres et diagonalisation"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/07-diagonalisation.html#pour-aller-plus-loin",
+    "href": "algebre-lineaire/07-diagonalisation.html#pour-aller-plus-loin",
+    "title": "Chapitre 7 : Valeurs propres et diagonalisation",
+    "section": "Pour aller plus loin",
+    "text": "Pour aller plus loin\nVoir la page Ressources.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 7 : Valeurs propres et diagonalisation"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/05-applications-lineaires.html",
+    "href": "algebre-lineaire/05-applications-lineaires.html",
+    "title": "Chapitre 5 : Applications linéaires",
+    "section": "",
+    "text": "NoteChapitre à rédiger\n\n\n\nCe chapitre est un squelette. Pour l’écrire, copie la structure du chapitre 1 et du modèle de fiche, puis lis la page Contribuer.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 5 : Applications linéaires"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/05-applications-lineaires.html#objectifs",
+    "href": "algebre-lineaire/05-applications-lineaires.html#objectifs",
+    "title": "Chapitre 5 : Applications linéaires",
+    "section": "Objectifs",
+    "text": "Objectifs\n\nDéterminer noyau et image d’une application linéaire\nAppliquer le théorème du rang",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 5 : Applications linéaires"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/05-applications-lineaires.html#cours",
+    "href": "algebre-lineaire/05-applications-lineaires.html#cours",
+    "title": "Chapitre 5 : Applications linéaires",
+    "section": "Cours",
+    "text": "Cours\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 5 : Applications linéaires"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/05-applications-lineaires.html#exemples",
+    "href": "algebre-lineaire/05-applications-lineaires.html#exemples",
+    "title": "Chapitre 5 : Applications linéaires",
+    "section": "Exemples",
+    "text": "Exemples\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 5 : Applications linéaires"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/05-applications-lineaires.html#exercices",
+    "href": "algebre-lineaire/05-applications-lineaires.html#exercices",
+    "title": "Chapitre 5 : Applications linéaires",
+    "section": "Exercices",
+    "text": "Exercices\nÀ rédiger : 3 exercices (★, ★★, ★★★) avec corrigés dans des blocs &lt;details&gt;.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 5 : Applications linéaires"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/05-applications-lineaires.html#erreurs-fréquentes",
+    "href": "algebre-lineaire/05-applications-lineaires.html#erreurs-fréquentes",
+    "title": "Chapitre 5 : Applications linéaires",
+    "section": "Erreurs fréquentes",
+    "text": "Erreurs fréquentes\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 5 : Applications linéaires"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/05-applications-lineaires.html#mini-projet-python",
+    "href": "algebre-lineaire/05-applications-lineaires.html#mini-projet-python",
+    "title": "Chapitre 5 : Applications linéaires",
+    "section": "Mini-projet Python",
+    "text": "Mini-projet Python\nIdée : Visualiser en 2D l’effet d’une application linéaire.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 5 : Applications linéaires"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/05-applications-lineaires.html#pour-aller-plus-loin",
+    "href": "algebre-lineaire/05-applications-lineaires.html#pour-aller-plus-loin",
+    "title": "Chapitre 5 : Applications linéaires",
+    "section": "Pour aller plus loin",
+    "text": "Pour aller plus loin\nVoir la page Ressources.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 5 : Applications linéaires"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/03-espaces-vectoriels.html",
+    "href": "algebre-lineaire/03-espaces-vectoriels.html",
+    "title": "Chapitre 3 : Espaces vectoriels",
+    "section": "",
+    "text": "NoteChapitre à rédiger\n\n\n\nCe chapitre est un squelette. Pour l’écrire, copie la structure du chapitre 1 et du modèle de fiche, puis lis la page Contribuer.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 3 : Espaces vectoriels"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/03-espaces-vectoriels.html#objectifs",
+    "href": "algebre-lineaire/03-espaces-vectoriels.html#objectifs",
+    "title": "Chapitre 3 : Espaces vectoriels",
+    "section": "Objectifs",
+    "text": "Objectifs\n\nReconnaître un sous-espace vectoriel\nManipuler combinaisons linéaires et sous-espaces engendrés",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 3 : Espaces vectoriels"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/03-espaces-vectoriels.html#cours",
+    "href": "algebre-lineaire/03-espaces-vectoriels.html#cours",
+    "title": "Chapitre 3 : Espaces vectoriels",
+    "section": "Cours",
+    "text": "Cours\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 3 : Espaces vectoriels"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/03-espaces-vectoriels.html#exemples",
+    "href": "algebre-lineaire/03-espaces-vectoriels.html#exemples",
+    "title": "Chapitre 3 : Espaces vectoriels",
+    "section": "Exemples",
+    "text": "Exemples\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 3 : Espaces vectoriels"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/03-espaces-vectoriels.html#exercices",
+    "href": "algebre-lineaire/03-espaces-vectoriels.html#exercices",
+    "title": "Chapitre 3 : Espaces vectoriels",
+    "section": "Exercices",
+    "text": "Exercices\nÀ rédiger : 3 exercices (★, ★★, ★★★) avec corrigés dans des blocs &lt;details&gt;.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 3 : Espaces vectoriels"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/03-espaces-vectoriels.html#erreurs-fréquentes",
+    "href": "algebre-lineaire/03-espaces-vectoriels.html#erreurs-fréquentes",
+    "title": "Chapitre 3 : Espaces vectoriels",
+    "section": "Erreurs fréquentes",
+    "text": "Erreurs fréquentes\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 3 : Espaces vectoriels"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/03-espaces-vectoriels.html#mini-projet-python",
+    "href": "algebre-lineaire/03-espaces-vectoriels.html#mini-projet-python",
+    "title": "Chapitre 3 : Espaces vectoriels",
+    "section": "Mini-projet Python",
+    "text": "Mini-projet Python\nIdée : Tester l’appartenance d’un vecteur à un sous-espace engendré.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 3 : Espaces vectoriels"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/03-espaces-vectoriels.html#pour-aller-plus-loin",
+    "href": "algebre-lineaire/03-espaces-vectoriels.html#pour-aller-plus-loin",
+    "title": "Chapitre 3 : Espaces vectoriels",
+    "section": "Pour aller plus loin",
+    "text": "Pour aller plus loin\nVoir la page Ressources.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 3 : Espaces vectoriels"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/01-systemes-lineaires.html",
+    "href": "algebre-lineaire/01-systemes-lineaires.html",
+    "title": "Chapitre 1 : Systèmes linéaires et pivot de Gauss",
+    "section": "",
+    "text": "À la fin de ce chapitre, tu sais :\n\nécrire un système linéaire sous forme matricielle ;\nappliquer les opérations élémentaires sur les lignes ;\nmettre un système sous forme échelonnée et lire ses solutions ;\ndiscuter le nombre de solutions : aucune, une seule ou une infinité.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 1 : Systèmes linéaires et pivot de Gauss"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/01-systemes-lineaires.html#objectifs",
+    "href": "algebre-lineaire/01-systemes-lineaires.html#objectifs",
+    "title": "Chapitre 1 : Systèmes linéaires et pivot de Gauss",
+    "section": "",
+    "text": "À la fin de ce chapitre, tu sais :\n\nécrire un système linéaire sous forme matricielle ;\nappliquer les opérations élémentaires sur les lignes ;\nmettre un système sous forme échelonnée et lire ses solutions ;\ndiscuter le nombre de solutions : aucune, une seule ou une infinité.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 1 : Systèmes linéaires et pivot de Gauss"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/01-systemes-lineaires.html#cours",
+    "href": "algebre-lineaire/01-systemes-lineaires.html#cours",
+    "title": "Chapitre 1 : Systèmes linéaires et pivot de Gauss",
+    "section": "Cours",
+    "text": "Cours\n\nSystèmes linéaires\n\n\n\n\n\n\nNoteDéfinition\n\n\n\nUn système linéaire de n équations à p inconnues s’écrit \n\\begin{cases}\na_{11}x_1+\\dots+a_{1p}x_p=b_1\\\\\n\\quad\\vdots\\\\\na_{n1}x_1+\\dots+a_{np}x_p=b_n\n\\end{cases}\n Une solution est un p-uplet (x_1,\\dots,x_p) qui vérifie toutes les équations.\n\n\nSous forme matricielle, on écrit AX=B, où A=(a_{ij}) est la matrice des coefficients, X la colonne des inconnues et B la colonne des seconds membres.\n\n\nOpérations élémentaires\nTrois opérations sur les lignes ne changent pas l’ensemble des solutions :\n\néchanger deux lignes : L_i \\leftrightarrow L_j ;\nmultiplier une ligne par un réel non nul : L_i \\leftarrow \\lambda L_i ;\najouter à une ligne un multiple d’une autre : L_i \\leftarrow L_i + \\mu L_j.\n\n\n\nMéthode du pivot de Gauss\n\nChoisir dans la première colonne non nulle un coefficient non nul : le pivot.\nLe placer en haut par échange de lignes.\nÉliminer les coefficients situés en dessous (ou au-dessus, pour Gauss-Jordan).\nRecommencer avec le sous-système restant.\n\n\n\n\n\n\n\nAstuceThéorème\n\n\n\nUn système linéaire a soit aucune solution, soit une seule, soit une infinité.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 1 : Systèmes linéaires et pivot de Gauss"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/01-systemes-lineaires.html#exemple-résolu",
+    "href": "algebre-lineaire/01-systemes-lineaires.html#exemple-résolu",
+    "title": "Chapitre 1 : Systèmes linéaires et pivot de Gauss",
+    "section": "Exemple résolu",
+    "text": "Exemple résolu\nRésolvons \n\\begin{cases}\nx+y+z=6\\\\\n2x-y+z=3\\\\\nx+2y-z=2\n\\end{cases}\n\nL_2\\leftarrow L_2-2L_1 et L_3\\leftarrow L_3-L_1 donnent \n\\begin{cases}\nx+y+z=6\\\\\n-3y-z=-9\\\\\ny-2z=-4\n\\end{cases}\n L_3\\leftarrow 3L_3+L_2 donne -7z=-21, donc z=3. Puis y=2 et x=1. La solution est (1,2,3).",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 1 : Systèmes linéaires et pivot de Gauss"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/01-systemes-lineaires.html#exercices",
+    "href": "algebre-lineaire/01-systemes-lineaires.html#exercices",
+    "title": "Chapitre 1 : Systèmes linéaires et pivot de Gauss",
+    "section": "Exercices",
+    "text": "Exercices\nExercice 1 (★) Résoudre \n\\begin{cases}\nx+2y+z=4\\\\\n2x+4y+3z=9\n\\end{cases}\n\n\n\nCorrigé\n\nL_2\\leftarrow L_2-2L_1 donne z=1. Il reste x+2y=3. On pose y=t (paramètre libre) : x=3-2t. L’ensemble des solutions est \\{(3-2t,\\;t,\\;1)\\;:\\;t\\in\\mathbb{R}\\} : une infinité de solutions.\n\nExercice 2 (★) Discuter l’existence de solutions de \n\\begin{cases}\nx+y=1\\\\\n2x+2y=3\n\\end{cases}\n\n\n\nCorrigé\n\nL_2\\leftarrow L_2-2L_1 donne 0=1, ce qui est absurde. Le système est incompatible : aucune solution.\n\nExercice 3 (★★) Pour quelles valeurs du paramètre m le système \n\\begin{cases}\nx+y=1\\\\\nx+my=2\n\\end{cases}\n a-t-il une solution unique ?\n\n\nCorrigé\n\nL_2\\leftarrow L_2-L_1 donne (m-1)y=1.\n\nSi m\\neq 1 : y=\\frac{1}{m-1}, puis x=1-y. La solution est unique.\nSi m=1 : on obtient 0=1, donc aucune solution.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 1 : Systèmes linéaires et pivot de Gauss"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/01-systemes-lineaires.html#erreurs-fréquentes",
+    "href": "algebre-lineaire/01-systemes-lineaires.html#erreurs-fréquentes",
+    "title": "Chapitre 1 : Systèmes linéaires et pivot de Gauss",
+    "section": "Erreurs fréquentes",
+    "text": "Erreurs fréquentes\n\n\n\n\n\n\nAvertissementÀ éviter\n\n\n\n\nMultiplier une ligne par 0 : cette opération n’est pas réversible et peut détruire des solutions.\nOublier de modifier le second membre en même temps que la ligne.\nConclure « aucune solution » dès qu’une ligne est nulle : une ligne 0=0 est sans danger, seule 0=c avec c\\neq0 est une contradiction.\nOublier les paramètres libres : s’il y a moins de pivots que d’inconnues, il y a une infinité de solutions (si le système est compatible).",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 1 : Systèmes linéaires et pivot de Gauss"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/01-systemes-lineaires.html#mini-projet-python-le-pivot-de-gauss-jordan-from-scratch",
+    "href": "algebre-lineaire/01-systemes-lineaires.html#mini-projet-python-le-pivot-de-gauss-jordan-from-scratch",
+    "title": "Chapitre 1 : Systèmes linéaires et pivot de Gauss",
+    "section": "Mini-projet Python : le pivot de Gauss-Jordan from scratch",
+    "text": "Mini-projet Python : le pivot de Gauss-Jordan from scratch\n\nimport numpy as np\n\ndef gauss_jordan(A, b, tol=1e-12):\n    \"\"\"Réduit le système AX = b. Retourne la matrice augmentée réduite et les colonnes pivots.\"\"\"\n    M = np.hstack([np.array(A, dtype=float), np.array(b, dtype=float).reshape(-1, 1)])\n    n, m = M.shape\n    row, pivots = 0, []\n    for col in range(m - 1):\n        if row &gt;= n:\n            break\n        p = row + np.argmax(np.abs(M[row:, col]))   # pivot partiel\n        if abs(M[p, col]) &lt; tol:\n            continue\n        M[[row, p]] = M[[p, row]]\n        M[row] /= M[row, col]\n        for i in range(n):\n            if i != row:\n                M[i] -= M[i, col] * M[row]\n        pivots.append(col)\n        row += 1\n    return M, pivots\n\nA = [[1, 1, 1], [2, -1, 1], [1, 2, -1]]\nb = [6, 3, 2]\nM, pivots = gauss_jordan(A, b)\nprint(M)\nprint(\"Pivots en colonnes :\", pivots)\n\n[[1. 0. 0. 1.]\n [0. 1. 0. 2.]\n [0. 0. 1. 3.]]\nPivots en colonnes : [0, 1, 2]\n\n\nÀ faire :\n\nVérifie le résultat avec np.linalg.solve(A, b).\nTeste le cas de l’exercice 2 : comment reconnais-tu un système incompatible dans la matrice finale ?\nAjoute une fonction qui affiche le nombre de solutions (aucune, une, une infinité).",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 1 : Systèmes linéaires et pivot de Gauss"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/01-systemes-lineaires.html#pour-aller-plus-loin",
+    "href": "algebre-lineaire/01-systemes-lineaires.html#pour-aller-plus-loin",
+    "title": "Chapitre 1 : Systèmes linéaires et pivot de Gauss",
+    "section": "Pour aller plus loin",
+    "text": "Pour aller plus loin\n\nCours : Exo7, « Algèbre linéaire », chapitre sur les systèmes linéaires (voir la page Ressources).\nVidéo : 3Blue1Brown, « Essence of linear algebra ».\nExercices : fiches d’exercices d’Exo7.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 1 : Systèmes linéaires et pivot de Gauss"
+    ]
+  },
+  {
+    "objectID": "a-propos.html",
+    "href": "a-propos.html",
+    "title": "À propos",
+    "section": "",
+    "text": "Maths Libre est un projet étudiant, gratuit et open source, né à Antananarivo (Madagascar)."
+  },
+  {
+    "objectID": "a-propos.html#objectif",
+    "href": "a-propos.html#objectif",
+    "title": "À propos",
+    "section": "Objectif",
+    "text": "Objectif\nOffrir un parcours progressif et en français pour apprendre les mathématiques, avec du code Python, en restant utilisable sur mobile et avec une connexion limitée."
+  },
+  {
+    "objectID": "a-propos.html#licences",
+    "href": "a-propos.html#licences",
+    "title": "À propos",
+    "section": "Licences",
+    "text": "Licences\n\nContenus : CC BY-SA 4.0\nCode : licence MIT"
+  },
+  {
+    "objectID": "a-propos.html#contact",
+    "href": "a-propos.html#contact",
+    "title": "À propos",
+    "section": "Contact",
+    "text": "Contact\nOuvre une issue sur le dépôt GitHub, ou écris à : (à compléter)."
+  },
+  {
+    "objectID": "algebre-lineaire/02-calcul-matriciel.html",
+    "href": "algebre-lineaire/02-calcul-matriciel.html",
+    "title": "Chapitre 2 : Calcul matriciel",
+    "section": "",
+    "text": "À la fin de ce chapitre, tu sais :\n\nadditionner, multiplier par un scalaire, multiplier et transposer des matrices ;\nreconnaître quand un produit est défini et quelle est la taille du résultat ;\ndécider si une matrice est inversible et calculer son inverse par le pivot ;\néviter les pièges de la non-commutativité.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 2 : Calcul matriciel"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/02-calcul-matriciel.html#objectifs",
+    "href": "algebre-lineaire/02-calcul-matriciel.html#objectifs",
+    "title": "Chapitre 2 : Calcul matriciel",
+    "section": "",
+    "text": "À la fin de ce chapitre, tu sais :\n\nadditionner, multiplier par un scalaire, multiplier et transposer des matrices ;\nreconnaître quand un produit est défini et quelle est la taille du résultat ;\ndécider si une matrice est inversible et calculer son inverse par le pivot ;\néviter les pièges de la non-commutativité.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 2 : Calcul matriciel"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/02-calcul-matriciel.html#cours",
+    "href": "algebre-lineaire/02-calcul-matriciel.html#cours",
+    "title": "Chapitre 2 : Calcul matriciel",
+    "section": "Cours",
+    "text": "Cours\n\nOpérations de base\nUne matrice A=(a_{ij}) de taille n\\times p a n lignes et p colonnes. La somme et la multiplication par un scalaire se font terme à terme (matrices de même taille).\n\n\n\n\n\n\nNoteDéfinition : produit matriciel\n\n\n\nSi A est de taille n\\times p et B de taille p\\times q, le produit AB est la matrice n\\times q dont le coefficient d’indices (i,j) est \n(AB)_{ij}=\\sum_{k=1}^{p}a_{ik}\\,b_{kj}.\n\n\n\nLe nombre de colonnes de A doit être égal au nombre de lignes de B. Le système du chapitre 1 s’écrit alors AX=B : c’est un produit matriciel.\n\n\nPropriétés\nQuand les produits sont définis :\n\n(AB)C=A(BC) (associativité) ;\nA(B+C)=AB+AC (distributivité) ;\nAI=IA=A, où I est la matrice identité ;\n(AB)^{T}=B^{T}A^{T}.\n\n\n\n\n\n\n\nAvertissementAttention\n\n\n\nEn général, AB\\neq BA, et AB=0 n’implique pas A=0 ou B=0.\n\n\n\n\nMatrices inversibles\n\n\n\n\n\n\nNoteDéfinition\n\n\n\nUne matrice carrée A de taille n est inversible s’il existe une matrice A^{-1} telle que AA^{-1}=A^{-1}A=I_n.\n\n\n\n\n\n\n\n\nAstuceThéorème\n\n\n\nSi A et B sont inversibles, alors AB l’est et (AB)^{-1}=B^{-1}A^{-1} (l’ordre s’inverse).\n\n\n\n\nCalcul de l’inverse par le pivot\nOn écrit la matrice augmentée [\\,A\\mid I\\,] et on applique les opérations élémentaires du chapitre 1. Si A peut être transformée en I, alors la partie droite devient A^{-1} : \n[\\,A\\mid I\\,]\\;\\longrightarrow\\;[\\,I\\mid A^{-1}\\,].\n Si un pivot manque (une ligne de zéros apparaît à gauche), A n’est pas inversible.\nPour une matrice 2\\times2, il existe aussi une formule : si ad-bc\\neq0, \n\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}^{-1}=\\frac{1}{ad-bc}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 2 : Calcul matriciel"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/02-calcul-matriciel.html#exemple-résolu",
+    "href": "algebre-lineaire/02-calcul-matriciel.html#exemple-résolu",
+    "title": "Chapitre 2 : Calcul matriciel",
+    "section": "Exemple résolu",
+    "text": "Exemple résolu\nCalculons l’inverse de A=\\begin{pmatrix}1&1\\\\1&2\\end{pmatrix} par le pivot.\n\n\\left(\\begin{array}{cc|cc}1&1&1&0\\\\1&2&0&1\\end{array}\\right)\n\\xrightarrow{L_2\\leftarrow L_2-L_1}\n\\left(\\begin{array}{cc|cc}1&1&1&0\\\\0&1&-1&1\\end{array}\\right)\n\\xrightarrow{L_1\\leftarrow L_1-L_2}\n\\left(\\begin{array}{cc|cc}1&0&2&-1\\\\0&1&-1&1\\end{array}\\right)\n\nDonc A^{-1}=\\begin{pmatrix}2&-1\\\\-1&1\\end{pmatrix}. On vérifie : AA^{-1}=\\begin{pmatrix}2-1&-1+1\\\\2-2&-1+2\\end{pmatrix}=I.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 2 : Calcul matriciel"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/02-calcul-matriciel.html#exercices",
+    "href": "algebre-lineaire/02-calcul-matriciel.html#exercices",
+    "title": "Chapitre 2 : Calcul matriciel",
+    "section": "Exercices",
+    "text": "Exercices\nExercice 1 (★) Soit A=\\begin{pmatrix}1&2\\\\0&1\\end{pmatrix} et B=\\begin{pmatrix}1&0\\\\3&1\\end{pmatrix}. Calculer AB et BA. Que constate-t-on ?\n\n\nCorrigé\n\n\nAB=\\begin{pmatrix}1\\cdot1+2\\cdot3&1\\cdot0+2\\cdot1\\\\0\\cdot1+1\\cdot3&0\\cdot0+1\\cdot1\\end{pmatrix}=\\begin{pmatrix}7&2\\\\3&1\\end{pmatrix},\n\\qquad\nBA=\\begin{pmatrix}1&2\\\\3&7\\end{pmatrix}.\n\nOn constate que AB\\neq BA : le produit matriciel n’est pas commutatif.\n\nExercice 2 (★★) Montrer que A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix} est inversible et calculer A^{-1}.\n\n\nCorrigé\n\nIci ad-bc=1\\cdot4-2\\cdot3=-2\\neq0, donc A est inversible, et \nA^{-1}=\\frac{1}{-2}\\begin{pmatrix}4&-2\\\\-3&1\\end{pmatrix}=\\begin{pmatrix}-2&1\\\\\\tfrac32&-\\tfrac12\\end{pmatrix}.\n\nVérification : AA^{-1}=\\begin{pmatrix}-2+3&1-1\\\\-6+6&3-2\\end{pmatrix}=I.\n\nExercice 3 (★★) Soit A une matrice carrée telle que A^2-3A+2I=0. Montrer que A est inversible et exprimer A^{-1} en fonction de A.\n\n\nCorrigé\n\nDe A^2-3A+2I=0, on tire A^2-3A=-2I, soit A(A-3I)=-2I. En divisant par -2 : A\\cdot\\Bigl(\\tfrac{3I-A}{2}\\Bigr)=I. Comme A commute avec 3I-A, on a aussi \\bigl(\\tfrac{3I-A}{2}\\bigr)A=I. Donc A est inversible et \nA^{-1}=\\frac{3I-A}{2}.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 2 : Calcul matriciel"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/02-calcul-matriciel.html#erreurs-fréquentes",
+    "href": "algebre-lineaire/02-calcul-matriciel.html#erreurs-fréquentes",
+    "title": "Chapitre 2 : Calcul matriciel",
+    "section": "Erreurs fréquentes",
+    "text": "Erreurs fréquentes\n\n\n\n\n\n\nAvertissementÀ éviter\n\n\n\n\nCroire que AB=BA. Conséquence : (A+B)^2\\neq A^2+2AB+B^2 en général (le bon développement est A^2+AB+BA+B^2).\nÉcrire (AB)^{-1}=A^{-1}B^{-1} : l’ordre doit s’inverser, (AB)^{-1}=B^{-1}A^{-1}.\nÉcrire (AB)^{T}=A^{T}B^{T} : là aussi, (AB)^{T}=B^{T}A^{T}.\nMultiplier terme à terme au lieu de faire le produit « lignes par colonnes ».\nPenser que AB=0 entraîne A=0 ou B=0 : par exemple \\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}^2=0.\nVouloir inverser une matrice non carrée ou dont un pivot manque.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 2 : Calcul matriciel"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/02-calcul-matriciel.html#mini-projet-python-inverser-une-matrice-par-le-pivot",
+    "href": "algebre-lineaire/02-calcul-matriciel.html#mini-projet-python-inverser-une-matrice-par-le-pivot",
+    "title": "Chapitre 2 : Calcul matriciel",
+    "section": "Mini-projet Python : inverser une matrice par le pivot",
+    "text": "Mini-projet Python : inverser une matrice par le pivot\n\nimport numpy as np\n\ndef inverse(A, tol=1e-12):\n    \"\"\"Inverse de A par Gauss-Jordan sur [A | I]. Lève une erreur si A n'est pas inversible.\"\"\"\n    A = np.array(A, dtype=float)\n    n = A.shape[0]\n    M = np.hstack([A, np.eye(n)])\n    for col in range(n):\n        p = col + np.argmax(np.abs(M[col:, col]))   # pivot partiel\n        if abs(M[p, col]) &lt; tol:\n            raise ValueError(\"Matrice non inversible\")\n        M[[col, p]] = M[[p, col]]\n        M[col] /= M[col, col]\n        for i in range(n):\n            if i != col:\n                M[i] -= M[i, col] * M[col]\n    return M[:, n:]\n\nA = [[1, 2], [3, 4]]\nAinv = inverse(A)\nprint(Ainv)\nprint(\"A @ Ainv ≈ I ?\", np.allclose(np.array(A) @ Ainv, np.eye(2)))\nprint(\"Comparaison avec NumPy :\", np.allclose(Ainv, np.linalg.inv(A)))\n\n[[-2.   1. ]\n [ 1.5 -0.5]]\nA @ Ainv ≈ I ? True\nComparaison avec NumPy : True\n\n\nÀ faire :\n\nTeste ta fonction sur la matrice de l’exemple résolu, puis sur une matrice 3\\times3 de ton choix.\nTeste \\begin{pmatrix}1&2\\\\2&4\\end{pmatrix} : pourquoi obtient-on une erreur ?\nVérifie numériquement que (AB)^{-1}=B^{-1}A^{-1} avec deux matrices aléatoires np.random.default_rng(0).random((3, 3)).",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 2 : Calcul matriciel"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/02-calcul-matriciel.html#pour-aller-plus-loin",
+    "href": "algebre-lineaire/02-calcul-matriciel.html#pour-aller-plus-loin",
+    "title": "Chapitre 2 : Calcul matriciel",
+    "section": "Pour aller plus loin",
+    "text": "Pour aller plus loin\n\nCours : Exo7, « Algèbre linéaire », chapitre sur le calcul matriciel (voir la page Ressources).\nVidéo : 3Blue1Brown, « Essence of linear algebra » (produit matriciel et composition de transformations).\nExercices : fiches d’exercices d’Exo7 sur les matrices.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 2 : Calcul matriciel"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/04-bases-et-dimension.html",
+    "href": "algebre-lineaire/04-bases-et-dimension.html",
+    "title": "Chapitre 4 : Bases et dimension",
+    "section": "",
+    "text": "NoteChapitre à rédiger\n\n\n\nCe chapitre est un squelette. Pour l’écrire, copie la structure du chapitre 1 et du modèle de fiche, puis lis la page Contribuer.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 4 : Bases et dimension"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/04-bases-et-dimension.html#objectifs",
+    "href": "algebre-lineaire/04-bases-et-dimension.html#objectifs",
+    "title": "Chapitre 4 : Bases et dimension",
+    "section": "Objectifs",
+    "text": "Objectifs\n\nDécider si une famille est libre, génératrice ou une base\nCalculer la dimension d’un espace et le rang d’une famille",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 4 : Bases et dimension"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/04-bases-et-dimension.html#cours",
+    "href": "algebre-lineaire/04-bases-et-dimension.html#cours",
+    "title": "Chapitre 4 : Bases et dimension",
+    "section": "Cours",
+    "text": "Cours\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 4 : Bases et dimension"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/04-bases-et-dimension.html#exemples",
+    "href": "algebre-lineaire/04-bases-et-dimension.html#exemples",
+    "title": "Chapitre 4 : Bases et dimension",
+    "section": "Exemples",
+    "text": "Exemples\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 4 : Bases et dimension"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/04-bases-et-dimension.html#exercices",
+    "href": "algebre-lineaire/04-bases-et-dimension.html#exercices",
+    "title": "Chapitre 4 : Bases et dimension",
+    "section": "Exercices",
+    "text": "Exercices\nÀ rédiger : 3 exercices (★, ★★, ★★★) avec corrigés dans des blocs &lt;details&gt;.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 4 : Bases et dimension"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/04-bases-et-dimension.html#erreurs-fréquentes",
+    "href": "algebre-lineaire/04-bases-et-dimension.html#erreurs-fréquentes",
+    "title": "Chapitre 4 : Bases et dimension",
+    "section": "Erreurs fréquentes",
+    "text": "Erreurs fréquentes\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 4 : Bases et dimension"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/04-bases-et-dimension.html#mini-projet-python",
+    "href": "algebre-lineaire/04-bases-et-dimension.html#mini-projet-python",
+    "title": "Chapitre 4 : Bases et dimension",
+    "section": "Mini-projet Python",
+    "text": "Mini-projet Python\nIdée : Extraire une base d’une famille génératrice avec SymPy.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 4 : Bases et dimension"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/04-bases-et-dimension.html#pour-aller-plus-loin",
+    "href": "algebre-lineaire/04-bases-et-dimension.html#pour-aller-plus-loin",
+    "title": "Chapitre 4 : Bases et dimension",
+    "section": "Pour aller plus loin",
+    "text": "Pour aller plus loin\nVoir la page Ressources.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 4 : Bases et dimension"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/06-determinants.html",
+    "href": "algebre-lineaire/06-determinants.html",
+    "title": "Chapitre 6 : Déterminants",
+    "section": "",
+    "text": "NoteChapitre à rédiger\n\n\n\nCe chapitre est un squelette. Pour l’écrire, copie la structure du chapitre 1 et du modèle de fiche, puis lis la page Contribuer.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 6 : Déterminants"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/06-determinants.html#objectifs",
+    "href": "algebre-lineaire/06-determinants.html#objectifs",
+    "title": "Chapitre 6 : Déterminants",
+    "section": "Objectifs",
+    "text": "Objectifs\n\nCalculer un déterminant par opérations et développement\nRelier déterminant, inversibilité, aire et volume",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 6 : Déterminants"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/06-determinants.html#cours",
+    "href": "algebre-lineaire/06-determinants.html#cours",
+    "title": "Chapitre 6 : Déterminants",
+    "section": "Cours",
+    "text": "Cours\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 6 : Déterminants"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/06-determinants.html#exemples",
+    "href": "algebre-lineaire/06-determinants.html#exemples",
+    "title": "Chapitre 6 : Déterminants",
+    "section": "Exemples",
+    "text": "Exemples\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 6 : Déterminants"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/06-determinants.html#exercices",
+    "href": "algebre-lineaire/06-determinants.html#exercices",
+    "title": "Chapitre 6 : Déterminants",
+    "section": "Exercices",
+    "text": "Exercices\nÀ rédiger : 3 exercices (★, ★★, ★★★) avec corrigés dans des blocs &lt;details&gt;.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 6 : Déterminants"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/06-determinants.html#erreurs-fréquentes",
+    "href": "algebre-lineaire/06-determinants.html#erreurs-fréquentes",
+    "title": "Chapitre 6 : Déterminants",
+    "section": "Erreurs fréquentes",
+    "text": "Erreurs fréquentes\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 6 : Déterminants"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/06-determinants.html#mini-projet-python",
+    "href": "algebre-lineaire/06-determinants.html#mini-projet-python",
+    "title": "Chapitre 6 : Déterminants",
+    "section": "Mini-projet Python",
+    "text": "Mini-projet Python\nIdée : Aire d’un parallélogramme et déterminant.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 6 : Déterminants"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/06-determinants.html#pour-aller-plus-loin",
+    "href": "algebre-lineaire/06-determinants.html#pour-aller-plus-loin",
+    "title": "Chapitre 6 : Déterminants",
+    "section": "Pour aller plus loin",
+    "text": "Pour aller plus loin\nVoir la page Ressources.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 1 (L1)",
+      "Chapitre 6 : Déterminants"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/08-espaces-euclidiens.html",
+    "href": "algebre-lineaire/08-espaces-euclidiens.html",
+    "title": "Chapitre 8 : Espaces euclidiens",
+    "section": "",
+    "text": "NoteChapitre à rédiger\n\n\n\nCe chapitre est un squelette. Pour l’écrire, copie la structure du chapitre 1 et du modèle de fiche, puis lis la page Contribuer.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 8 : Espaces euclidiens"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/08-espaces-euclidiens.html#objectifs",
+    "href": "algebre-lineaire/08-espaces-euclidiens.html#objectifs",
+    "title": "Chapitre 8 : Espaces euclidiens",
+    "section": "Objectifs",
+    "text": "Objectifs\n\nUtiliser produit scalaire, norme et orthogonalité\nAppliquer le procédé de Gram-Schmidt",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 8 : Espaces euclidiens"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/08-espaces-euclidiens.html#cours",
+    "href": "algebre-lineaire/08-espaces-euclidiens.html#cours",
+    "title": "Chapitre 8 : Espaces euclidiens",
+    "section": "Cours",
+    "text": "Cours\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 8 : Espaces euclidiens"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/08-espaces-euclidiens.html#exemples",
+    "href": "algebre-lineaire/08-espaces-euclidiens.html#exemples",
+    "title": "Chapitre 8 : Espaces euclidiens",
+    "section": "Exemples",
+    "text": "Exemples\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 8 : Espaces euclidiens"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/08-espaces-euclidiens.html#exercices",
+    "href": "algebre-lineaire/08-espaces-euclidiens.html#exercices",
+    "title": "Chapitre 8 : Espaces euclidiens",
+    "section": "Exercices",
+    "text": "Exercices\nÀ rédiger : 3 exercices (★, ★★, ★★★) avec corrigés dans des blocs &lt;details&gt;.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 8 : Espaces euclidiens"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/08-espaces-euclidiens.html#erreurs-fréquentes",
+    "href": "algebre-lineaire/08-espaces-euclidiens.html#erreurs-fréquentes",
+    "title": "Chapitre 8 : Espaces euclidiens",
+    "section": "Erreurs fréquentes",
+    "text": "Erreurs fréquentes\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 8 : Espaces euclidiens"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/08-espaces-euclidiens.html#mini-projet-python",
+    "href": "algebre-lineaire/08-espaces-euclidiens.html#mini-projet-python",
+    "title": "Chapitre 8 : Espaces euclidiens",
+    "section": "Mini-projet Python",
+    "text": "Mini-projet Python\nIdée : Gram-Schmidt et décomposition QR.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 8 : Espaces euclidiens"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/08-espaces-euclidiens.html#pour-aller-plus-loin",
+    "href": "algebre-lineaire/08-espaces-euclidiens.html#pour-aller-plus-loin",
+    "title": "Chapitre 8 : Espaces euclidiens",
+    "section": "Pour aller plus loin",
+    "text": "Pour aller plus loin\nVoir la page Ressources.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 2 (L2)",
+      "Chapitre 8 : Espaces euclidiens"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/10-trigonalisation-jordan.html",
+    "href": "algebre-lineaire/10-trigonalisation-jordan.html",
+    "title": "Chapitre 10 : Trigonalisation et réduction de Jordan",
+    "section": "",
+    "text": "NoteChapitre à rédiger\n\n\n\nCe chapitre est un squelette. Pour l’écrire, copie la structure du chapitre 1 et du modèle de fiche, puis lis la page Contribuer.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 10 : Trigonalisation et réduction de Jordan"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/10-trigonalisation-jordan.html#objectifs",
+    "href": "algebre-lineaire/10-trigonalisation-jordan.html#objectifs",
+    "title": "Chapitre 10 : Trigonalisation et réduction de Jordan",
+    "section": "Objectifs",
+    "text": "Objectifs\n\nUtiliser polynôme minimal et théorème de Cayley-Hamilton\nTrigonaliser une matrice",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 10 : Trigonalisation et réduction de Jordan"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/10-trigonalisation-jordan.html#cours",
+    "href": "algebre-lineaire/10-trigonalisation-jordan.html#cours",
+    "title": "Chapitre 10 : Trigonalisation et réduction de Jordan",
+    "section": "Cours",
+    "text": "Cours\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 10 : Trigonalisation et réduction de Jordan"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/10-trigonalisation-jordan.html#exemples",
+    "href": "algebre-lineaire/10-trigonalisation-jordan.html#exemples",
+    "title": "Chapitre 10 : Trigonalisation et réduction de Jordan",
+    "section": "Exemples",
+    "text": "Exemples\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 10 : Trigonalisation et réduction de Jordan"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/10-trigonalisation-jordan.html#exercices",
+    "href": "algebre-lineaire/10-trigonalisation-jordan.html#exercices",
+    "title": "Chapitre 10 : Trigonalisation et réduction de Jordan",
+    "section": "Exercices",
+    "text": "Exercices\nÀ rédiger : 3 exercices (★, ★★, ★★★) avec corrigés dans des blocs &lt;details&gt;.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 10 : Trigonalisation et réduction de Jordan"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/10-trigonalisation-jordan.html#erreurs-fréquentes",
+    "href": "algebre-lineaire/10-trigonalisation-jordan.html#erreurs-fréquentes",
+    "title": "Chapitre 10 : Trigonalisation et réduction de Jordan",
+    "section": "Erreurs fréquentes",
+    "text": "Erreurs fréquentes\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 10 : Trigonalisation et réduction de Jordan"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/10-trigonalisation-jordan.html#mini-projet-python",
+    "href": "algebre-lineaire/10-trigonalisation-jordan.html#mini-projet-python",
+    "title": "Chapitre 10 : Trigonalisation et réduction de Jordan",
+    "section": "Mini-projet Python",
+    "text": "Mini-projet Python\nIdée : Vérifier Cayley-Hamilton avec SymPy.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 10 : Trigonalisation et réduction de Jordan"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/10-trigonalisation-jordan.html#pour-aller-plus-loin",
+    "href": "algebre-lineaire/10-trigonalisation-jordan.html#pour-aller-plus-loin",
+    "title": "Chapitre 10 : Trigonalisation et réduction de Jordan",
+    "section": "Pour aller plus loin",
+    "text": "Pour aller plus loin\nVoir la page Ressources.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 10 : Trigonalisation et réduction de Jordan"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/12-algebre-lineaire-numerique.html",
+    "href": "algebre-lineaire/12-algebre-lineaire-numerique.html",
+    "title": "Chapitre 12 : Algèbre linéaire numérique",
+    "section": "",
+    "text": "NoteChapitre à rédiger\n\n\n\nCe chapitre est un squelette. Pour l’écrire, copie la structure du chapitre 1 et du modèle de fiche, puis lis la page Contribuer.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 12 : Algèbre linéaire numérique"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/12-algebre-lineaire-numerique.html#objectifs",
+    "href": "algebre-lineaire/12-algebre-lineaire-numerique.html#objectifs",
+    "title": "Chapitre 12 : Algèbre linéaire numérique",
+    "section": "Objectifs",
+    "text": "Objectifs\n\nComprendre la factorisation LU et le conditionnement\nAppliquer l’algèbre linéaire à PageRank et à la programmation linéaire",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 12 : Algèbre linéaire numérique"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/12-algebre-lineaire-numerique.html#cours",
+    "href": "algebre-lineaire/12-algebre-lineaire-numerique.html#cours",
+    "title": "Chapitre 12 : Algèbre linéaire numérique",
+    "section": "Cours",
+    "text": "Cours\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 12 : Algèbre linéaire numérique"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/12-algebre-lineaire-numerique.html#exemples",
+    "href": "algebre-lineaire/12-algebre-lineaire-numerique.html#exemples",
+    "title": "Chapitre 12 : Algèbre linéaire numérique",
+    "section": "Exemples",
+    "text": "Exemples\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 12 : Algèbre linéaire numérique"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/12-algebre-lineaire-numerique.html#exercices",
+    "href": "algebre-lineaire/12-algebre-lineaire-numerique.html#exercices",
+    "title": "Chapitre 12 : Algèbre linéaire numérique",
+    "section": "Exercices",
+    "text": "Exercices\nÀ rédiger : 3 exercices (★, ★★, ★★★) avec corrigés dans des blocs &lt;details&gt;.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 12 : Algèbre linéaire numérique"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/12-algebre-lineaire-numerique.html#erreurs-fréquentes",
+    "href": "algebre-lineaire/12-algebre-lineaire-numerique.html#erreurs-fréquentes",
+    "title": "Chapitre 12 : Algèbre linéaire numérique",
+    "section": "Erreurs fréquentes",
+    "text": "Erreurs fréquentes\nÀ rédiger.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 12 : Algèbre linéaire numérique"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/12-algebre-lineaire-numerique.html#mini-projet-python",
+    "href": "algebre-lineaire/12-algebre-lineaire-numerique.html#mini-projet-python",
+    "title": "Chapitre 12 : Algèbre linéaire numérique",
+    "section": "Mini-projet Python",
+    "text": "Mini-projet Python\nIdée : Implémenter PageRank par la méthode de la puissance.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 12 : Algèbre linéaire numérique"
+    ]
+  },
+  {
+    "objectID": "algebre-lineaire/12-algebre-lineaire-numerique.html#pour-aller-plus-loin",
+    "href": "algebre-lineaire/12-algebre-lineaire-numerique.html#pour-aller-plus-loin",
+    "title": "Chapitre 12 : Algèbre linéaire numérique",
+    "section": "Pour aller plus loin",
+    "text": "Pour aller plus loin\nVoir la page Ressources.",
+    "crumbs": [
+      "Parcours",
+      "Niveau 3 (L3 - M1)",
+      "Chapitre 12 : Algèbre linéaire numérique"
+    ]
+  },
+  {
+    "objectID": "contribuer.html",
+    "href": "contribuer.html",
+    "title": "Contribuer",
+    "section": "",
+    "text": "Tout le monde peut aider, même sans connaître Git à fond."
+  },
+  {
+    "objectID": "contribuer.html#façons-de-contribuer",
+    "href": "contribuer.html#façons-de-contribuer",
+    "title": "Contribuer",
+    "section": "Façons de contribuer",
+    "text": "Façons de contribuer\n\nCorriger une faute ou une erreur de maths (le bouton « Edit this page » ouvre le fichier sur GitHub).\nAjouter un exercice corrigé à un chapitre existant.\nÉcrire un chapitre à partir du modèle de fiche.\nProposer une ressource gratuite et légale.\nRelire un chapitre et signaler ce qui n’est pas clair."
+  },
+  {
+    "objectID": "contribuer.html#démarrer",
+    "href": "contribuer.html#démarrer",
+    "title": "Contribuer",
+    "section": "Démarrer",
+    "text": "Démarrer\n\nCherche une issue étiquetée good first issue sur le dépôt.\nFais un fork, crée une branche, modifie, puis ouvre une pull request.\nLe guide détaillé est dans le fichier CONTRIBUTING.md du dépôt."
+  },
+  {
+    "objectID": "contribuer.html#règles-essentielles",
+    "href": "contribuer.html#règles-essentielles",
+    "title": "Contribuer",
+    "section": "Règles essentielles",
+    "text": "Règles essentielles\n\nÉcris avec tes propres mots : ne copie pas de textes sous licence NC (Exo7, MIT OCW).\nChaque exercice a un corrigé complet.\nTa contribution est publiée sous CC BY-SA 4.0 (contenus) et MIT (code)."
+  },
+  {
+    "objectID": "glossaire.html",
+    "href": "glossaire.html",
+    "title": "Glossaire",
+    "section": "",
+    "text": "Glossaire français, avec l’équivalent anglais pour lire les ressources internationales.\n\n\n\n\n\n\n\n\nFrançais\nAnglais\nDéfinition courte\n\n\n\n\nPivot\npivot\nCoefficient non nul utilisé pour éliminer une colonne\n\n\nMatrice échelonnée\nrow echelon form\nMatrice dont les pivots descendent en escalier\n\n\nRang\nrank\nNombre de pivots, dimension de l’image\n\n\nNoyau\nkernel / null space\nVecteurs envoyés sur zéro par l’application\n\n\nImage\nimage / range\nEnsemble des valeurs prises par l’application\n\n\nBase\nbasis\nFamille libre et génératrice\n\n\nValeur propre\neigenvalue\nScalaire \\lambda tel que Av=\\lambda v pour un v\\neq0\n\n\nVecteur propre\neigenvector\nVecteur v\\neq0 tel que Av=\\lambda v\n\n\n\nAjoute un terme par pull request, en gardant l’ordre alphabétique.\n\n\n\n Retour au sommet"
+  },
+  {
+    "objectID": "modele/modele-fiche.html",
+    "href": "modele/modele-fiche.html",
+    "title": "Chapitre N : Titre du chapitre",
+    "section": "",
+    "text": "Savoir …\nSavoir …"
+  },
+  {
+    "objectID": "modele/modele-fiche.html#objectifs",
+    "href": "modele/modele-fiche.html#objectifs",
+    "title": "Chapitre N : Titre du chapitre",
+    "section": "",
+    "text": "Savoir …\nSavoir …"
+  },
+  {
+    "objectID": "modele/modele-fiche.html#cours",
+    "href": "modele/modele-fiche.html#cours",
+    "title": "Chapitre N : Titre du chapitre",
+    "section": "Cours",
+    "text": "Cours\n\n\n\n\n\n\nNoteDéfinition\n\n\n\n…\n\n\n\n\n\n\n\n\nAstuceThéorème\n\n\n\n…\n\n\n\n\n\n\n\n\nImportantPreuve (idée)\n\n\n\n…"
+  },
+  {
+    "objectID": "modele/modele-fiche.html#exemples",
+    "href": "modele/modele-fiche.html#exemples",
+    "title": "Chapitre N : Titre du chapitre",
+    "section": "Exemples",
+    "text": "Exemples"
+  },
+  {
+    "objectID": "modele/modele-fiche.html#exercices",
+    "href": "modele/modele-fiche.html#exercices",
+    "title": "Chapitre N : Titre du chapitre",
+    "section": "Exercices",
+    "text": "Exercices\nExercice 1 (★) …\n\n\nCorrigé\n\n…\n\nExercice 2 (★★) …\n\n\nCorrigé\n\n…\n\nExercice 3 (★★★) …\n\n\nCorrigé\n\n…"
+  },
+  {
+    "objectID": "modele/modele-fiche.html#erreurs-fréquentes",
+    "href": "modele/modele-fiche.html#erreurs-fréquentes",
+    "title": "Chapitre N : Titre du chapitre",
+    "section": "Erreurs fréquentes",
+    "text": "Erreurs fréquentes\n\n\n\n\n\n\nAvertissementÀ éviter\n\n\n\n\n…"
+  },
+  {
+    "objectID": "modele/modele-fiche.html#mini-projet-python",
+    "href": "modele/modele-fiche.html#mini-projet-python",
+    "title": "Chapitre N : Titre du chapitre",
+    "section": "Mini-projet Python",
+    "text": "Mini-projet Python\n\nimport numpy as np\n# Code court, commenté, reproductible"
+  },
+  {
+    "objectID": "modele/modele-fiche.html#pour-aller-plus-loin",
+    "href": "modele/modele-fiche.html#pour-aller-plus-loin",
+    "title": "Chapitre N : Titre du chapitre",
+    "section": "Pour aller plus loin",
+    "text": "Pour aller plus loin\n\nCours : titre, auteur, lien (licence : …)\nVidéo : titre, auteur, lien\nExercices : titre, auteur, lien\n\nDernière vérification des liens : AAAA-MM-JJ"
+  }
+]
