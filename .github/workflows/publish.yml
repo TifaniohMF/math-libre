@@ -24,9 +24,16 @@ jobs:
 
       - uses: quarto-dev/quarto-actions/setup@v2
 
-      - name: Publier sur GitHub Pages
-        uses: quarto-dev/quarto-actions/publish@v2
-        with:
-          target: gh-pages
+      - name: Vérifier l'installation de Quarto
+        run: quarto check
+
+      - name: Construire le site
+        run: quarto render
+
+      - name: Publier sur la branche gh-pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          quarto publish gh-pages --no-prompt --no-browser --no-render
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

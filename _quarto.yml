@@ -1,6 +1,15 @@
 project:
   type: website
   output-dir: _site
+  # On ne construit que les vraies pages du site : le modèle de fiche, les
+  # README, CONTRIBUTING.md, etc. et les notebooks ne sont pas rendus.
+  render:
+    - "*.qmd"
+    - "algebre-lineaire/*.qmd"
+    - "ressources/*.qmd"
+  # Les notebooks sont copiés tels quels pour être téléchargeables.
+  resources:
+    - "notebooks/*.ipynb"
 
 lang: fr
 
@@ -8,8 +17,8 @@ website:
   title: "Maths Libre"
   description: "Apprendre les mathématiques pas à pas, gratuitement. Du L1 au Master."
   # À remplacer par ton adresse GitHub Pages et ton dépôt
-  site-url: "https://math-libre.github.io/maths-libre"
-  repo-url: "https://github.com/TifaniohMF/math-libre"
+  site-url: "https://VOTRE-NOM.github.io/maths-libre"
+  repo-url: "https://github.com/VOTRE-NOM/maths-libre"
   repo-actions: [edit, issue]
   back-to-top-navigation: true
   page-navigation: true
