@@ -24,6 +24,25 @@ jobs:
 
       - uses: quarto-dev/quarto-actions/setup@v2
 
+      - name: Configurer Git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Créer la branche gh-pages si elle n'existe pas
+        run: |
+          if ! git ls-remote --exit-code --heads origin gh-pages > /dev/null 2>&1; then
+            echo "La branche gh-pages n'existe pas : création."
+            git worktree add --detach /tmp/ghp-init
+            cd /tmp/ghp-init
+            git checkout --orphan gh-pages
+            git rm -rf . > /dev/null
+            git commit --allow-empty -m "Initialise la branche gh-pages"
+            git push origin gh-pages
+          else
+            echo "La branche gh-pages existe déjà."
+          fi
+
       - name: Vérifier l'installation de Quarto
         run: quarto check
 
@@ -31,9 +50,6 @@ jobs:
         run: quarto render
 
       - name: Publier sur la branche gh-pages
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          quarto publish gh-pages --no-prompt --no-browser --no-render
+        run: quarto publish gh-pages --no-prompt --no-browser --no-render
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

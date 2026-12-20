@@ -8,7 +8,7 @@ Tout le monde peut aider, même sans connaître Git à fond.
 
 - **Corriger** une faute ou une erreur de maths (le bouton « Edit this page » ouvre le fichier sur GitHub).
 - **Ajouter un exercice corrigé** à un chapitre existant.
-- **Écrire un chapitre** à partir du [modèle de fiche](https://github.com/VOTRE-NOM/maths-libre/blob/main/modele/modele-fiche.qmd).
+- **Écrire un chapitre** à partir du [modèle de fiche](https://github.com/TufaniohMF/maths-libre/blob/main/modele/modele-fiche.qmd).
 - **Proposer une ressource** gratuite et légale.
 - **Relire** un chapitre et signaler ce qui n'est pas clair.
 
