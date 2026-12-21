@@ -26,6 +26,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -77,6 +112,49 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../styles.css">
 </head>
@@ -260,11 +338,17 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#objectifs" id="toc-objectifs" class="nav-link active" data-scroll-target="#objectifs">Objectifs</a></li>
-  <li><a href="#cours" id="toc-cours" class="nav-link" data-scroll-target="#cours">Cours</a></li>
-  <li><a href="#exemples" id="toc-exemples" class="nav-link" data-scroll-target="#exemples">Exemples</a></li>
+  <li><a href="#cours" id="toc-cours" class="nav-link" data-scroll-target="#cours">Cours</a>
+  <ul class="collapse">
+  <li><a href="#espaces-vectoriels" id="toc-espaces-vectoriels" class="nav-link" data-scroll-target="#espaces-vectoriels">Espaces vectoriels</a></li>
+  <li><a href="#sous-espaces-vectoriels" id="toc-sous-espaces-vectoriels" class="nav-link" data-scroll-target="#sous-espaces-vectoriels">Sous-espaces vectoriels</a></li>
+  <li><a href="#combinaisons-linéaires-et-sous-espace-engendré" id="toc-combinaisons-linéaires-et-sous-espace-engendré" class="nav-link" data-scroll-target="#combinaisons-linéaires-et-sous-espace-engendré">Combinaisons linéaires et sous-espace engendré</a></li>
+  <li><a href="#intersection-somme-somme-directe" id="toc-intersection-somme-somme-directe" class="nav-link" data-scroll-target="#intersection-somme-somme-directe">Intersection, somme, somme directe</a></li>
+  </ul></li>
+  <li><a href="#exemple-résolu" id="toc-exemple-résolu" class="nav-link" data-scroll-target="#exemple-résolu">Exemple résolu</a></li>
   <li><a href="#exercices" id="toc-exercices" class="nav-link" data-scroll-target="#exercices">Exercices</a></li>
   <li><a href="#erreurs-fréquentes" id="toc-erreurs-fréquentes" class="nav-link" data-scroll-target="#erreurs-fréquentes">Erreurs fréquentes</a></li>
-  <li><a href="#mini-projet-python" id="toc-mini-projet-python" class="nav-link" data-scroll-target="#mini-projet-python">Mini-projet Python</a></li>
+  <li><a href="#mini-projet-python-appartenance-et-somme-directe" id="toc-mini-projet-python-appartenance-et-somme-directe" class="nav-link" data-scroll-target="#mini-projet-python-appartenance-et-somme-directe">Mini-projet Python : appartenance et somme directe</a></li>
   <li><a href="#pour-aller-plus-loin" id="toc-pour-aller-plus-loin" class="nav-link" data-scroll-target="#pour-aller-plus-loin">Pour aller plus loin</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/TifaniohMF/math-libre/edit/main/algebre-lineaire/03-espaces-vectoriels.qmd" class="toc-action"><i class="bi bi-github"></i>Modifier cette page</a></li><li><a href="https://github.com/TifaniohMF/math-libre/issues/new" class="toc-action"><i class="bi empty"></i>Faire part d'un problème</a></li></ul></div></nav>
@@ -275,7 +359,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Fil d'Ariane"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../algebre-lineaire/01-systemes-lineaires.html">Niveau 1 (L1)</a></li><li class="breadcrumb-item"><a href="../algebre-lineaire/03-espaces-vectoriels.html">Chapitre 3 : Espaces vectoriels</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">Chapitre 3 : Espaces vectoriels</h1>
-<p class="subtitle lead">L1 · environ 4 h · Prérequis : chapitre 2</p>
+<p class="subtitle lead">L1 · environ 4 h · Prérequis : chapitres 1 et 2</p>
 </div>
 
 
@@ -292,49 +376,208 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="objectifs" class="level2">
+<h2 class="anchored" data-anchor-id="objectifs">Objectifs</h2>
+<p>À la fin de ce chapitre, tu sais :</p>
+<ul>
+<li>reconnaître un espace vectoriel et citer les exemples usuels ;</li>
+<li>démontrer qu’un ensemble est (ou n’est pas) un sous-espace vectoriel ;</li>
+<li>manipuler combinaisons linéaires et sous-espace engendré <span class="math inline">\operatorname{Vect}</span> ;</li>
+<li>utiliser intersection, somme et somme directe de sous-espaces.</li>
+</ul>
+</section>
+<section id="cours" class="level2">
+<h2 class="anchored" data-anchor-id="cours">Cours</h2>
+<section id="espaces-vectoriels" class="level3">
+<h3 class="anchored" data-anchor-id="espaces-vectoriels">Espaces vectoriels</h3>
+<p>Un <strong>espace vectoriel</strong> (sur <span class="math inline">\mathbb{R}</span>) est un ensemble <span class="math inline">E</span> muni d’une addition <span class="math inline">x+y</span> et d’une multiplication par un réel <span class="math inline">\lambda x</span>, qui vérifient les règles de calcul usuelles : l’addition est associative, commutative, avec un élément neutre <span class="math inline">0</span> et des opposés, et pour tous <span class="math inline">x,y\in E</span> et <span class="math inline">\lambda,\mu\in\mathbb{R}</span> : <span class="math display">
+\lambda(x+y)=\lambda x+\lambda y,\quad (\lambda+\mu)x=\lambda x+\mu x,\quad \lambda(\mu x)=(\lambda\mu)x,\quad 1\cdot x=x.
+</span> Les éléments de <span class="math inline">E</span> s’appellent des <strong>vecteurs</strong>.</p>
+<p><strong>Exemples de référence :</strong></p>
+<ul>
+<li><span class="math inline">\mathbb{R}^n</span>, avec les opérations terme à terme ;</li>
+<li>l’ensemble <span class="math inline">\mathcal{M}_{n,p}(\mathbb{R})</span> des matrices <span class="math inline">n\times p</span> (chapitre 2) ;</li>
+<li>l’ensemble <span class="math inline">\mathbb{R}[X]</span> des polynômes ;</li>
+<li>l’ensemble des fonctions de <span class="math inline">\mathbb{R}</span> dans <span class="math inline">\mathbb{R}</span>, et celui des suites réelles.</li>
+</ul>
+</section>
+<section id="sous-espaces-vectoriels" class="level3">
+<h3 class="anchored" data-anchor-id="sous-espaces-vectoriels">Sous-espaces vectoriels</h3>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Chapitre à rédiger
+<span class="screen-reader-only">Note</span>Définition
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Ce chapitre est un squelette. Pour l’écrire, copie la structure du <a href="../algebre-lineaire/01-systemes-lineaires.html">chapitre 1</a> et du <a href="https://github.com/VOTRE-NOM/maths-libre/blob/main/modele/modele-fiche.qmd">modèle de fiche</a>, puis lis la page <a href="../contribuer.html">Contribuer</a>.</p>
+<p>Une partie <span class="math inline">F</span> de <span class="math inline">E</span> est un <strong>sous-espace vectoriel</strong> de <span class="math inline">E</span> si <span class="math inline">F</span>, muni des mêmes opérations, est lui-même un espace vectoriel.</p>
 </div>
 </div>
-<section id="objectifs" class="level2">
-<h2 class="anchored" data-anchor-id="objectifs">Objectifs</h2>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Astuce</span>Caractérisation (à utiliser en pratique)
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><span class="math inline">F</span> est un sous-espace vectoriel de <span class="math inline">E</span> si et seulement si :</p>
+<ol type="1">
+<li><span class="math inline">0\in F</span> ;</li>
+<li>pour tous <span class="math inline">x,y\in F</span>, <span class="math inline">x+y\in F</span> ;</li>
+<li>pour tout <span class="math inline">x\in F</span> et <span class="math inline">\lambda\in\mathbb{R}</span>, <span class="math inline">\lambda x\in F</span>.</li>
+</ol>
+<p>On peut regrouper 2 et 3 : pour tous <span class="math inline">x,y\in F</span> et <span class="math inline">\lambda,\mu\in\mathbb{R}</span>, <span class="math inline">\lambda x+\mu y\in F</span>.</p>
+</div>
+</div>
+<p><strong>Lien avec le chapitre 1 :</strong> l’ensemble des solutions d’un système <strong>homogène</strong> <span class="math inline">AX=0</span> est un sous-espace vectoriel de <span class="math inline">\mathbb{R}^p</span>. Un système avec second membre non nul n’en donne pas (le vecteur nul n’est pas solution).</p>
+</section>
+<section id="combinaisons-linéaires-et-sous-espace-engendré" class="level3">
+<h3 class="anchored" data-anchor-id="combinaisons-linéaires-et-sous-espace-engendré">Combinaisons linéaires et sous-espace engendré</h3>
+<p>Une <strong>combinaison linéaire</strong> de <span class="math inline">v_1,\dots,v_p</span> est un vecteur <span class="math inline">\lambda_1v_1+\dots+\lambda_pv_p</span> avec <span class="math inline">\lambda_i\in\mathbb{R}</span>.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Définition
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Le <strong>sous-espace engendré</strong> par <span class="math inline">v_1,\dots,v_p</span> est l’ensemble de leurs combinaisons linéaires : <span class="math display">
+\operatorname{Vect}(v_1,\dots,v_p)=\{\lambda_1v_1+\dots+\lambda_pv_p\;:\;\lambda_i\in\mathbb{R}\}.
+</span> C’est le <strong>plus petit</strong> sous-espace vectoriel contenant <span class="math inline">v_1,\dots,v_p</span>. Par convention, <span class="math inline">\operatorname{Vect}(\varnothing)=\{0\}</span>.</p>
+</div>
+</div>
+</section>
+<section id="intersection-somme-somme-directe" class="level3">
+<h3 class="anchored" data-anchor-id="intersection-somme-somme-directe">Intersection, somme, somme directe</h3>
 <ul>
-<li>Reconnaître un sous-espace vectoriel</li>
-<li>Manipuler combinaisons linéaires et sous-espaces engendrés</li>
+<li>L’<strong>intersection</strong> <span class="math inline">F\cap G</span> de deux sous-espaces est un sous-espace.</li>
+<li>L’<strong>union</strong> <span class="math inline">F\cup G</span> n’est en général <strong>pas</strong> un sous-espace.</li>
+<li>La <strong>somme</strong> <span class="math inline">F+G=\{x+y\;:\;x\in F,\ y\in G\}</span> est un sous-espace : c’est le plus petit qui contient <span class="math inline">F</span> et <span class="math inline">G</span>.</li>
+<li>On dit que la somme est <strong>directe</strong>, et on note <span class="math inline">F\oplus G</span>, si <span class="math inline">F\cap G=\{0\}</span>. Dans ce cas, tout vecteur de <span class="math inline">F+G</span> s’écrit de <strong>façon unique</strong> <span class="math inline">x+y</span> avec <span class="math inline">x\in F</span>, <span class="math inline">y\in G</span>.</li>
+<li><span class="math inline">F</span> et <span class="math inline">G</span> sont <strong>supplémentaires</strong> dans <span class="math inline">E</span> si <span class="math inline">E=F\oplus G</span>, c’est-à-dire <span class="math inline">F+G=E</span> <strong>et</strong> <span class="math inline">F\cap G=\{0\}</span>.</li>
 </ul>
 </section>
-<section id="cours" class="level2">
-<h2 class="anchored" data-anchor-id="cours">Cours</h2>
-<p><em>À rédiger.</em></p>
 </section>
-<section id="exemples" class="level2">
-<h2 class="anchored" data-anchor-id="exemples">Exemples</h2>
-<p><em>À rédiger.</em></p>
+<section id="exemple-résolu" class="level2">
+<h2 class="anchored" data-anchor-id="exemple-résolu">Exemple résolu</h2>
+<p>Montrons que <span class="math inline">F=\{(x,y,z)\in\mathbb{R}^3\;:\;x+y-z=0\}</span> est un sous-espace de <span class="math inline">\mathbb{R}^3</span>, puis déterminons une famille génératrice.</p>
+<ol type="1">
+<li><span class="math inline">0=(0,0,0)</span> vérifie <span class="math inline">0+0-0=0</span>, donc <span class="math inline">0\in F</span>.</li>
+<li>Soient <span class="math inline">u=(x,y,z)</span> et <span class="math inline">u'=(x',y',z')</span> dans <span class="math inline">F</span>, et <span class="math inline">\lambda,\mu\in\mathbb{R}</span>. Alors <span class="math inline">\lambda u+\mu u'=(\lambda x+\mu x',\ \lambda y+\mu y',\ \lambda z+\mu z')</span> et <span class="math display">
+(\lambda x+\mu x')+(\lambda y+\mu y')-(\lambda z+\mu z')=\lambda\underbrace{(x+y-z)}_{=0}+\mu\underbrace{(x'+y'-z')}_{=0}=0.
+</span> Donc <span class="math inline">\lambda u+\mu u'\in F</span> : <span class="math inline">F</span> est un sous-espace vectoriel.</li>
+</ol>
+<p>Pour la famille génératrice, un vecteur de <span class="math inline">F</span> vérifie <span class="math inline">z=x+y</span>, donc <span class="math display">
+(x,y,z)=(x,y,x+y)=x\,(1,0,1)+y\,(0,1,1).
+</span> Ainsi <span class="math inline">F=\operatorname{Vect}\bigl((1,0,1),(0,1,1)\bigr)</span>.</p>
 </section>
 <section id="exercices" class="level2">
 <h2 class="anchored" data-anchor-id="exercices">Exercices</h2>
-<p><em>À rédiger : 3 exercices (★, ★★, ★★★) avec corrigés dans des blocs <code>&lt;details&gt;</code>.</em></p>
+<p><strong>Exercice 1 (★)</strong> Parmi les parties de <span class="math inline">\mathbb{R}^2</span> suivantes, lesquelles sont des sous-espaces vectoriels ? <span class="math inline">A=\{(x,y)\;:\;x=2y\}</span>, <span class="math inline">B=\{(x,y)\;:\;x+y=1\}</span>, <span class="math inline">C=\{(x,y)\;:\;xy=0\}</span>.</p>
+<details>
+<summary>
+Corrigé
+</summary>
+<ul>
+<li><strong><span class="math inline">A</span> est un sous-espace.</strong> <span class="math inline">(0,0)\in A</span>. Si <span class="math inline">(x,y),(x',y')\in A</span>, alors <span class="math inline">x=2y</span> et <span class="math inline">x'=2y'</span>, donc <span class="math inline">\lambda x+\mu x'=2(\lambda y+\mu y')</span> : la combinaison linéaire est dans <span class="math inline">A</span>. (Ou encore : <span class="math inline">A=\operatorname{Vect}((2,1))</span>.)</li>
+<li><strong><span class="math inline">B</span> n’en est pas un.</strong> <span class="math inline">(0,0)\notin B</span>, car <span class="math inline">0+0\neq1</span>.</li>
+<li><strong><span class="math inline">C</span> n’en est pas un.</strong> <span class="math inline">(0,0)\in C</span>, et <span class="math inline">(1,0)</span>, <span class="math inline">(0,1)\in C</span>, mais <span class="math inline">(1,0)+(0,1)=(1,1)</span> vérifie <span class="math inline">1\cdot1=1\neq0</span>, donc <span class="math inline">(1,1)\notin C</span> : <span class="math inline">C</span> n’est pas stable par addition. <span class="math inline">C</span> est une réunion de deux droites, pas un sous-espace.</li>
+</ul>
+</details>
+<p><strong>Exercice 2 (★★)</strong> Montrer que l’ensemble <span class="math inline">S</span> des matrices symétriques de <span class="math inline">\mathcal{M}_2(\mathbb{R})</span> est un sous-espace vectoriel et en donner une famille génératrice.</p>
+<details>
+<summary>
+Corrigé
+</summary>
+<p>Une matrice <span class="math inline">2\times2</span> est symétrique si et seulement si elle s’écrit <span class="math inline">\begin{pmatrix}a&amp;b\\b&amp;c\end{pmatrix}</span> avec <span class="math inline">a,b,c\in\mathbb{R}</span>. Or <span class="math display">
+\begin{pmatrix}a&amp;b\\b&amp;c\end{pmatrix}=a\begin{pmatrix}1&amp;0\\0&amp;0\end{pmatrix}+b\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}+c\begin{pmatrix}0&amp;0\\0&amp;1\end{pmatrix}.
+</span> Donc <span class="math inline">S=\operatorname{Vect}(E_1,E_2,E_3)</span> avec ces trois matrices. Un sous-espace engendré est un sous-espace vectoriel, donc <span class="math inline">S</span> en est un, et <span class="math inline">(E_1,E_2,E_3)</span> est une famille génératrice.</p>
+</details>
+<p><strong>Exercice 3 (★★★)</strong> Dans <span class="math inline">\mathbb{R}^3</span>, soit <span class="math inline">F=\{(x,y,z)\;:\;x+y+z=0\}</span> et <span class="math inline">G=\operatorname{Vect}\bigl((1,1,1)\bigr)</span>. Montrer que <span class="math inline">F</span> et <span class="math inline">G</span> sont supplémentaires.</p>
+<details>
+<summary>
+Corrigé
+</summary>
+<p><strong><span class="math inline">F\cap G=\{0\}</span>.</strong> Un vecteur de <span class="math inline">G</span> s’écrit <span class="math inline">(t,t,t)</span>. Il est dans <span class="math inline">F</span> si <span class="math inline">3t=0</span>, c’est-à-dire <span class="math inline">t=0</span>. Donc <span class="math inline">F\cap G=\{0\}</span>.</p>
+<p><strong><span class="math inline">F+G=\mathbb{R}^3</span>.</strong> Soit <span class="math inline">(x,y,z)\in\mathbb{R}^3</span> et <span class="math inline">s=x+y+z</span>. Posons <span class="math inline">g=\tfrac{s}{3}(1,1,1)\in G</span> et <span class="math inline">f=(x,y,z)-g</span>. La somme des coordonnées de <span class="math inline">f</span> vaut <span class="math inline">s-3\cdot\tfrac{s}{3}=0</span>, donc <span class="math inline">f\in F</span>. Ainsi <span class="math inline">(x,y,z)=f+g\in F+G</span>.</p>
+<p>Les deux conditions sont vérifiées : <span class="math inline">\mathbb{R}^3=F\oplus G</span>.</p>
+</details>
 </section>
 <section id="erreurs-fréquentes" class="level2">
 <h2 class="anchored" data-anchor-id="erreurs-fréquentes">Erreurs fréquentes</h2>
-<p><em>À rédiger.</em></p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Avertissement</span>À éviter
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>Oublier de vérifier que <span class="math inline">0\in F</span>. C’est le test le plus rapide pour <strong>éliminer</strong> un candidat (comme <span class="math inline">B</span> à l’exercice 1), mais il ne suffit pas pour conclure que c’est un sous-espace (comme <span class="math inline">C</span>).</li>
+<li>Croire qu’une équation <strong>non homogène</strong> (du type <span class="math inline">x+y=1</span>) définit un sous-espace.</li>
+<li>Croire que l’union de deux sous-espaces est un sous-espace. Elle ne l’est que si l’un contient l’autre.</li>
+<li>Vérifier la stabilité avec des <strong>exemples numériques</strong> : une preuve doit utiliser des vecteurs et des scalaires <strong>quelconques</strong>.</li>
+<li>Confondre <span class="math inline">F\cap G=\{0\}</span> avec <span class="math inline">F\oplus G=E</span> : il faut <strong>aussi</strong> <span class="math inline">F+G=E</span>.</li>
+<li>Oublier que <span class="math inline">\operatorname{Vect}(v_1,\dots,v_p)</span> est un <strong>ensemble</strong> de vecteurs, pas la famille elle-même.</li>
+</ul>
+</div>
+</div>
 </section>
-<section id="mini-projet-python" class="level2">
-<h2 class="anchored" data-anchor-id="mini-projet-python">Mini-projet Python</h2>
-<p><em>Idée : Tester l’appartenance d’un vecteur à un sous-espace engendré.</em></p>
+<section id="mini-projet-python-appartenance-et-somme-directe" class="level2">
+<h2 class="anchored" data-anchor-id="mini-projet-python-appartenance-et-somme-directe">Mini-projet Python : appartenance et somme directe</h2>
+<p>Un vecteur <span class="math inline">v</span> appartient à <span class="math inline">\operatorname{Vect}(v_1,\dots,v_p)</span> si et seulement si ajouter <span class="math inline">v</span> à la famille <strong>ne fait pas augmenter le rang</strong>.</p>
+<div id="312a0d03" class="cell" data-execution_count="1">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> rang(vecteurs):</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Rang d'une famille de vecteurs (liste de listes)."""</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> np.linalg.matrix_rank(np.array(vecteurs, dtype<span class="op">=</span><span class="bu">float</span>))</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> appartient(v, famille):</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""v appartient-il à Vect(famille) ?"""</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> rang(famille <span class="op">+</span> [v]) <span class="op">==</span> rang(famille)</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>F <span class="op">=</span> [[<span class="dv">1</span>, <span class="dv">0</span>, <span class="dv">1</span>], [<span class="dv">0</span>, <span class="dv">1</span>, <span class="dv">1</span>]]          <span class="co"># F = Vect((1,0,1), (0,1,1)), c'est le plan z = x + y</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(appartient([<span class="dv">2</span>, <span class="dv">3</span>, <span class="dv">5</span>], F))     <span class="co"># True : 2*(1,0,1) + 3*(0,1,1)</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(appartient([<span class="dv">1</span>, <span class="dv">1</span>, <span class="dv">1</span>], F))     <span class="co"># False : z devrait valoir 2</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="co"># Somme directe : dim(F+G) = dim F + dim G  &lt;=&gt;  F ∩ G = {0}</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> [[<span class="dv">1</span>, <span class="dv">1</span>, <span class="dv">1</span>]]</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(rang(F <span class="op">+</span> G) <span class="op">==</span> rang(F) <span class="op">+</span> rang(G))   <span class="co"># True : F et G sont en somme directe</span></span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(rang(F <span class="op">+</span> G))                         <span class="co"># 3 : F + G = R^3, donc supplémentaires</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>True
+False
+True
+3</code></pre>
+</div>
+</div>
+<p><strong>À faire :</strong></p>
+<ol type="1">
+<li>Teste l’appartenance de <code>[1, 2, 3]</code> et de <code>[0, 0, 0]</code> à <span class="math inline">F</span> : que remarques-tu pour le vecteur nul ?</li>
+<li>Remplace <span class="math inline">G</span> par <code>[[1, 0, 1]]</code> : la somme est-elle encore directe ? Pourquoi ?</li>
+<li>Écris une fonction <code>est_libre(famille)</code> qui renvoie <code>True</code> si le rang est égal au nombre de vecteurs (on y reviendra au chapitre 4).</li>
+</ol>
 </section>
 <section id="pour-aller-plus-loin" class="level2">
 <h2 class="anchored" data-anchor-id="pour-aller-plus-loin">Pour aller plus loin</h2>
-<p>Voir la page <a href="../ressources/index.html">Ressources</a>.</p>
+<ul>
+<li><strong>Cours</strong> : Exo7, « Algèbre linéaire », chapitres sur les espaces vectoriels (voir la page <a href="../ressources/index.html">Ressources</a>).</li>
+<li><strong>Vidéo</strong> : 3Blue1Brown, « Essence of linear algebra » (combinaisons linéaires, espace engendré et indépendance).</li>
+<li><strong>Exercices</strong> : fiches d’exercices d’Exo7 sur les sous-espaces vectoriels.</li>
+</ul>
 
 
 </section>
