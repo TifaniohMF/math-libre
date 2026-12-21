@@ -40,7 +40,7 @@ subtitle: "Du pivot de Gauss à la SVD"
 | [12. Algèbre linéaire numérique](12-algebre-lineaire-numerique.qmd) | LU, conditionnement, PageRank |
 
 ::: {.callout-note title="État d'avancement"}
-Les chapitres 1 et 2 sont rédigés et servent de modèle. Les autres sont à écrire : voir la page [Contribuer](../contribuer.qmd).
+Les chapitres 1 à 3 sont rédigés et servent de modèle. Les autres sont à écrire : voir la page [Contribuer](../contribuer.qmd).
 :::
 
 ## Ressources de référence pour tout le parcours
