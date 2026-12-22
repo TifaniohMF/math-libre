@@ -1,38 +1,228 @@
 ---
 title: "Chapitre 4 : Bases et dimension"
-subtitle: "L1 · environ 4 h · Prérequis : chapitre 3"
+subtitle: "L1 · environ 5 h · Prérequis : chapitres 1 à 3"
 jupyter: python3
 ---
 
-::: {.callout-note title="Chapitre à rédiger"}
-Ce chapitre est un squelette. Pour l'écrire, copie la structure du [chapitre 1](01-systemes-lineaires.qmd) et du [modèle de fiche](https://github.com/VOTRE-NOM/maths-libre/blob/main/modele/modele-fiche.qmd), puis lis la page [Contribuer](../contribuer.qmd).
-:::
-
 ## Objectifs
 
-- Décider si une famille est libre, génératrice ou une base
-- Calculer la dimension d'un espace et le rang d'une famille
+À la fin de ce chapitre, tu sais :
+
+- décider si une famille de vecteurs est libre, génératrice, ou une base ;
+- calculer des coordonnées dans une base ;
+- déterminer la dimension d'un espace ou d'un sous-espace, et en donner une base ;
+- utiliser la formule de Grassmann et le rang d'une famille.
 
 ## Cours
 
-*À rédiger.*
+### Familles libres et liées
 
-## Exemples
+::: {.callout-note title="Définition"}
+Une famille $(v_1,\dots,v_p)$ de vecteurs de $E$ est **libre** si
+$$
+\lambda_1v_1+\dots+\lambda_pv_p=0\ \Longrightarrow\ \lambda_1=\dots=\lambda_p=0.
+$$
+Elle est **liée** dans le cas contraire : il existe une combinaison linéaire nulle dont les coefficients ne sont **pas tous nuls**.
+:::
 
-*À rédiger.*
+Quelques faits utiles :
+
+- une famille qui contient le vecteur nul est liée ;
+- deux vecteurs sont liés si et seulement s'ils sont colinéaires ;
+- toute sous-famille d'une famille libre est libre ;
+- une famille liée reste liée si on lui ajoute des vecteurs.
+
+### Familles génératrices et bases
+
+Une famille $(v_1,\dots,v_p)$ est **génératrice** de $E$ si $\operatorname{Vect}(v_1,\dots,v_p)=E$ (chapitre 3).
+
+::: {.callout-note title="Définition"}
+Une **base** de $E$ est une famille à la fois **libre** et **génératrice**.
+:::
+
+::: {.callout-tip title="Théorème (coordonnées)"}
+$(e_1,\dots,e_n)$ est une base de $E$ si et seulement si tout vecteur $x\in E$ s'écrit **de façon unique**
+$$
+x=x_1e_1+\dots+x_ne_n.
+$$
+Les réels $(x_1,\dots,x_n)$ sont les **coordonnées** de $x$ dans cette base. L'**ordre** des vecteurs de la base compte.
+:::
+
+**Bases usuelles :**
+
+- $\mathbb{R}^n$ : la base canonique $e_1=(1,0,\dots,0),\ \dots,\ e_n=(0,\dots,0,1)$ ;
+- $\mathbb{R}_n[X]$ (polynômes de degré $\le n$) : $(1,X,\dots,X^n)$ ;
+- $\mathcal{M}_{n,p}(\mathbb{R})$ : les $np$ matrices $E_{ij}$ qui ont un $1$ en position $(i,j)$ et des $0$ ailleurs.
+
+### Dimension
+
+::: {.callout-tip title="Théorème (admis)"}
+Si $E$ possède une famille génératrice finie, alors toutes ses bases ont **le même nombre d'éléments**. Ce nombre est la **dimension** de $E$, notée $\dim E$.
+:::
+
+Ainsi $\dim\mathbb{R}^n=n$, $\dim\mathbb{R}_n[X]=n+1$ et $\dim\mathcal{M}_{n,p}(\mathbb{R})=np$.
+
+Si $\dim E=n$, alors :
+
+- toute famille libre a **au plus** $n$ éléments, toute famille génératrice en a **au moins** $n$ ;
+- pour une famille de **exactement $n$ vecteurs**, les trois propriétés « libre », « génératrice » et « base » sont **équivalentes** ;
+- (*base incomplète, admis*) toute famille libre peut être complétée en une base ;
+- (*extraction, admis*) de toute famille génératrice on peut extraire une base.
+
+Pour un sous-espace $F$ de $E$ : $\dim F\le\dim E$, avec égalité si et seulement si $F=E$.
+
+### Formule de Grassmann
+
+::: {.callout-tip title="Théorème"}
+Si $F$ et $G$ sont deux sous-espaces de dimension finie,
+$$
+\dim(F+G)=\dim F+\dim G-\dim(F\cap G).
+$$
+En particulier, la somme est directe si et seulement si $\dim(F+G)=\dim F+\dim G$.
+:::
+
+### Rang d'une famille et d'une matrice
+
+Le **rang** d'une famille est la dimension du sous-espace qu'elle engendre : $\operatorname{rg}(v_1,\dots,v_p)=\dim\operatorname{Vect}(v_1,\dots,v_p)$.
+
+Le **rang d'une matrice** est le rang de la famille de ses colonnes. On le lit avec le pivot (chapitre 1) : c'est le **nombre de pivots**.
+
+::: {.callout-tip title="Méthode : tester si une famille de $\mathbb{R}^n$ est libre"}
+On place les vecteurs en **colonnes** d'une matrice $A$. La famille est libre si et seulement si le système homogène $AX=0$ n'a que la solution nulle, c'est-à-dire si et seulement si $\operatorname{rg}A=p$ (le nombre de vecteurs).
+:::
+
+## Exemple résolu
+
+La famille $v_1=(1,2,1)$, $v_2=(2,1,0)$, $v_3=(1,-1,-1)$ de $\mathbb{R}^3$ est-elle libre ?
+
+Cherchons $\lambda,\mu,\nu$ tels que $\lambda v_1+\mu v_2+\nu v_3=0$ :
+$$
+\begin{cases}
+\lambda+2\mu+\nu=0\\
+2\lambda+\mu-\nu=0\\
+\lambda-\nu=0
+\end{cases}
+$$
+La troisième équation donne $\nu=\lambda$. La première devient $2\lambda+2\mu=0$, donc $\mu=-\lambda$. La deuxième est alors vérifiée : $2\lambda-\lambda-\lambda=0$.
+
+Il y a donc une infinité de solutions $(\lambda,\mu,\nu)=(t,-t,t)$. Avec $t=1$ :
+$$
+v_1-v_2+v_3=0.
+$$
+La famille est **liée**, bien que ses vecteurs soient deux à deux non colinéaires. Comme $v_3=v_2-v_1$, on a $\operatorname{Vect}(v_1,v_2,v_3)=\operatorname{Vect}(v_1,v_2)$. Et $(v_1,v_2)$ est libre (non colinéaires), donc c'est une **base** de ce sous-espace, qui est de dimension $2$ (le rang de la famille).
 
 ## Exercices
 
-*À rédiger : 3 exercices (★, ★★, ★★★) avec corrigés dans des blocs `<details>`.*
+**Exercice 1 (★)** Montrer que $\bigl((1,1),(1,2)\bigr)$ est une base de $\mathbb{R}^2$ et calculer les coordonnées de $(3,5)$ dans cette base.
+
+<details><summary>Corrigé</summary>
+
+*Libre.* Si $\lambda(1,1)+\mu(1,2)=0$, alors $\lambda+\mu=0$ et $\lambda+2\mu=0$. En soustrayant, $\mu=0$, puis $\lambda=0$.
+
+Comme $\dim\mathbb{R}^2=2$ et que la famille est libre avec $2$ vecteurs, c'est une base.
+
+*Coordonnées.* On cherche $a,b$ tels que $a(1,1)+b(1,2)=(3,5)$ :
+$$
+\begin{cases}a+b=3\\a+2b=5\end{cases}
+\ \Longrightarrow\ b=2,\ a=1.
+$$
+Les coordonnées de $(3,5)$ sont $(1,2)$.
+
+</details>
+
+**Exercice 2 (★★)** Déterminer une base et la dimension de $F=\{(x,y,z,t)\in\mathbb{R}^4\;:\;x+y=0\ \text{et}\ z-t=0\}$.
+
+<details><summary>Corrigé</summary>
+
+Un vecteur de $F$ vérifie $y=-x$ et $t=z$ ; il s'écrit
+$$
+(x,-x,z,z)=x\,(1,-1,0,0)+z\,(0,0,1,1).
+$$
+Donc $F=\operatorname{Vect}\bigl((1,-1,0,0),(0,0,1,1)\bigr)$. Ces deux vecteurs ne sont pas colinéaires, donc la famille est libre : c'est une base de $F$ et $\dim F=2$.
+
+*Vérification :* $4$ inconnues et $2$ équations indépendantes donnent $4-2=2$.
+
+</details>
+
+**Exercice 3 (★★)** Dans $\mathbb{R}^3$, soit $F=\operatorname{Vect}\bigl((1,0,1),(0,1,1)\bigr)$ et $G=\{(x,y,z)\;:\;x=y\}$. Calculer $\dim F$, $\dim G$, $\dim(F\cap G)$ puis $\dim(F+G)$. La somme est-elle directe ?
+
+<details><summary>Corrigé</summary>
+
+- $\dim F=2$ : les deux vecteurs générateurs ne sont pas colinéaires, donc ils forment une base.
+- $\dim G=2$ : $(x,x,z)=x(1,1,0)+z(0,0,1)$, base $\bigl((1,1,0),(0,0,1)\bigr)$.
+- $F\cap G$ : un vecteur $(x,y,z)$ de $F$ vérifie $z=x+y$, et de $G$ vérifie $x=y$. Donc $(x,x,2x)=x(1,1,2)$, et $\dim(F\cap G)=1$.
+
+Par la formule de Grassmann : $\dim(F+G)=2+2-1=3=\dim\mathbb{R}^3$, donc $F+G=\mathbb{R}^3$.
+
+Comme $F\cap G\neq\{0\}$, la somme n'est **pas directe** : $F$ et $G$ ne sont pas supplémentaires.
+
+</details>
 
 ## Erreurs fréquentes
 
-*À rédiger.*
+::: {.callout-warning title="À éviter"}
+- Croire que « deux à deux non colinéaires » suffit pour être libre : dans l'exemple résolu, les trois vecteurs sont deux à deux non colinéaires et pourtant liés.
+- Dire qu'une famille de $n$ vecteurs de $\mathbb{R}^n$ est une base sans rien vérifier : il faut qu'elle soit **libre** (ou génératrice).
+- Appliquer « $n$ vecteurs libres, donc base » sans connaître $\dim E$.
+- Conclure qu'une famille est liée dès qu'on trouve des coefficients $\lambda_i$ : ils doivent être **non tous nuls** (la solution $0,\dots,0$ existe toujours).
+- Changer l'**ordre** des vecteurs de la base en donnant des coordonnées : $(1,2)$ n'est pas $(2,1)$.
+- Mal compter la dimension d'un sous-espace défini par des équations : $\{x+y=0\}$ dans $\mathbb{R}^3$ est de dimension $3-1=2$, pas $1$. Et il faut que les équations soient **indépendantes**.
+:::
 
-## Mini-projet Python
+## Mini-projet Python : bases, coordonnées et dimension
 
-*Idée : Extraire une base d'une famille génératrice avec SymPy.*
+```{python}
+import numpy as np
+
+def rang(vecteurs):
+    """Rang d'une famille de vecteurs (liste de listes)."""
+    return np.linalg.matrix_rank(np.array(vecteurs, dtype=float))
+
+def est_libre(famille):
+    """Libre si le rang est égal au nombre de vecteurs."""
+    return rang(famille) == len(famille)
+
+def extraire_base(famille):
+    """Garde, dans l'ordre, chaque vecteur qui n'est pas combinaison des précédents."""
+    base = []
+    for v in famille:
+        candidat = base + [v]
+        if est_libre(candidat):
+            base = candidat
+    return base
+
+def coordonnees(v, base):
+    """Coordonnées de v dans la base (les vecteurs de la base sont mis en colonnes)."""
+    B = np.array(base, dtype=float).T
+    x, *_ = np.linalg.lstsq(B, np.array(v, dtype=float), rcond=None)
+    if not np.allclose(B @ x, v):
+        raise ValueError("v n'est pas dans le sous-espace engendré par la base")
+    return x
+
+# Exemple résolu : famille liée, de rang 2
+famille = [[1, 2, 1], [2, 1, 0], [1, -1, -1]]
+print("Libre ?", est_libre(famille))                # False
+print("Rang :", rang(famille))                      # 2
+print("Base extraite :", extraire_base(famille))    # les deux premiers vecteurs
+
+# Exercice 1 : coordonnées de (3,5) dans la base ((1,1),(1,2))
+print(coordonnees([3, 5], [[1, 1], [1, 2]]))        # [1. 2.]
+
+# Exercice 3 : formule de Grassmann
+F = [[1, 0, 1], [0, 1, 1]]
+G = [[1, 1, 0], [0, 0, 1]]
+dim_somme = rang(F + G)
+print("dim(F+G) =", dim_somme, " dim(F∩G) =", rang(F) + rang(G) - dim_somme)
+```
+
+**À faire :**
+
+1. Teste `est_libre` sur la base canonique de $\mathbb{R}^3$, puis sur une famille contenant le vecteur nul.
+2. Dans l'exercice 1, remplace $(3,5)$ par un vecteur de ton choix et vérifie le résultat à la main.
+3. Que renvoie `coordonnees([1, 2, 3], [[1, 0, 0], [0, 1, 0]])` ? Pourquoi une erreur ?
 
 ## Pour aller plus loin
 
-Voir la page [Ressources](../ressources/index.qmd).
+- **Cours** : Exo7, « Algèbre linéaire », chapitres sur les familles libres, génératrices et la dimension (voir la page [Ressources](../ressources/index.qmd)).
+- **Vidéo** : 3Blue1Brown, « Essence of linear algebra » (bases, indépendance linéaire et espace engendré).
+- **Exercices** : fiches d'exercices d'Exo7 sur les espaces vectoriels de dimension finie.
