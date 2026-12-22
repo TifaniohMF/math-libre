@@ -1,39 +1,55 @@
-# Maths Libre
+# Maths & Informatique — Tifanioh Randrianoelina
 
-Site gratuit et open source pour apprendre les mathématiques de façon progressive, du L1 au Master.
-Il combine des cours et exercices corrigés écrits par la communauté avec une sélection de ressources libres.
-
-- Premier parcours : **algèbre linéaire**
-- Langue : français
-- Pensé pour être **léger** et lisible sur mobile (connexion limitée)
+Site personnel de mathématiques et d'informatique : articles, projets et notes, en français avec une page d'accueil en anglais. Construit avec [Quarto](https://quarto.org), mode clair et sombre.
 
 ## Contenu du dépôt
 
 ```
-maths-libre/
-├── _quarto.yml            configuration du site
-├── index.qmd              page d'accueil
-├── algebre-lineaire/      chapitres (un fichier .qmd par chapitre)
-├── notebooks/             notebooks Python téléchargeables
-├── ressources/            ressources externes gratuites, triées
-├── modele/                modèle de fiche de cours
-├── glossaire.qmd, formules.qmd, contribuer.qmd, a-propos.qmd
-└── .github/               modèles d'issues, PR et déploiement automatique
+portfolio-academic/
+├── _quarto.yml            configuration (navigation, thèmes, flux RSS)
+├── styles.scss            couleurs et mise en page
+├── index.qmd              accueil avec les derniers articles
+├── articles.qmd           liste des articles, filtrable par catégorie
+├── projets.qmd            projets open source
+├── about.qmd              à propos
+├── contact.qmd            contact
+├── posts/                 un dossier par article
+│   └── AAAA-MM-JJ-titre/index.qmd
+├── en/                    page d'accueil en anglais
+└── .github/workflows/     publication automatique sur GitHub Pages
 ```
 
-## Installation local (Linux)
+## Ajouter un article
+
+1. Créez un dossier `posts/AAAA-MM-JJ-titre-court/`.
+2. Ajoutez-y un fichier `index.qmd` avec ce modèle :
+
+```yaml
+---
+title: "Titre de l'article"
+description: "Une phrase de résumé."
+author: "Tifanioh Randrianoelina"
+date: "AAAA-MM-JJ"
+categories: [Algèbre linéaire, Débutant]
+---
+```
+
+3. Rédigez l'article en Markdown. Les formules s'écrivent en LaTeX : `$...$` en ligne, `$$...$$` en bloc.
+4. Vérifiez avec `quarto preview`, puis poussez sur `main`.
+
+Les catégories utilisées jusqu'ici : *Algèbre linéaire*, *Optimisation*, *Probabilités*, *Informatique*. Niveaux : *Débutant*, *Intermédiaire*, *Avancé*.
+
+## Installation locale (Linux)
 
 1. Installer Quarto : télécharger le `.deb` sur <https://quarto.org>, puis `sudo dpkg -i quarto-*.deb`
-2. Installer les dépendances Python : `pip install -r requirements.txt`
-3. (PDF) `quarto install tinytex`
-4. Prévisualiser : `quarto preview`
-5. Construire : `quarto render`
+2. Prévisualiser : `quarto preview`
+3. Construire : `quarto render`
 
-## Contribuer
+## Publication
 
-Lis [CONTRIBUTING.md](CONTRIBUTING.md). Les tâches pour débutants portent l'étiquette `good first issue`.
+Le workflow `.github/workflows/publish.yml` construit le site et le publie sur GitHub Pages à chaque push sur `main`. Le flux RSS des articles est généré dans `articles.xml`.
 
 ## Licences
 
-- Contenus (cours, exercices, textes) : **CC BY-SA 4.0**, voir [LICENSE-CONTENT.md](LICENSE-CONTENT.md)
-- Code (scripts, notebooks, configuration) : **MIT**, voir [LICENSE](LICENSE)
+- Contenus (articles, textes) : **CC BY-SA 4.0**
+- Code (configuration, styles, workflow) : **MIT**
