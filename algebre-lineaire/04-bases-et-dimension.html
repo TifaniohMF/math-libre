@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="fr" xml:lang="fr"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -26,6 +26,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -45,7 +80,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-4121197f66b3b80831a76ea5a80043cf.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
@@ -77,6 +112,49 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../styles.css">
 </head>
@@ -260,11 +338,18 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#objectifs" id="toc-objectifs" class="nav-link active" data-scroll-target="#objectifs">Objectifs</a></li>
-  <li><a href="#cours" id="toc-cours" class="nav-link" data-scroll-target="#cours">Cours</a></li>
-  <li><a href="#exemples" id="toc-exemples" class="nav-link" data-scroll-target="#exemples">Exemples</a></li>
+  <li><a href="#cours" id="toc-cours" class="nav-link" data-scroll-target="#cours">Cours</a>
+  <ul class="collapse">
+  <li><a href="#familles-libres-et-liées" id="toc-familles-libres-et-liées" class="nav-link" data-scroll-target="#familles-libres-et-liées">Familles libres et liées</a></li>
+  <li><a href="#familles-génératrices-et-bases" id="toc-familles-génératrices-et-bases" class="nav-link" data-scroll-target="#familles-génératrices-et-bases">Familles génératrices et bases</a></li>
+  <li><a href="#dimension" id="toc-dimension" class="nav-link" data-scroll-target="#dimension">Dimension</a></li>
+  <li><a href="#formule-de-grassmann" id="toc-formule-de-grassmann" class="nav-link" data-scroll-target="#formule-de-grassmann">Formule de Grassmann</a></li>
+  <li><a href="#rang-dune-famille-et-dune-matrice" id="toc-rang-dune-famille-et-dune-matrice" class="nav-link" data-scroll-target="#rang-dune-famille-et-dune-matrice">Rang d’une famille et d’une matrice</a></li>
+  </ul></li>
+  <li><a href="#exemple-résolu" id="toc-exemple-résolu" class="nav-link" data-scroll-target="#exemple-résolu">Exemple résolu</a></li>
   <li><a href="#exercices" id="toc-exercices" class="nav-link" data-scroll-target="#exercices">Exercices</a></li>
   <li><a href="#erreurs-fréquentes" id="toc-erreurs-fréquentes" class="nav-link" data-scroll-target="#erreurs-fréquentes">Erreurs fréquentes</a></li>
-  <li><a href="#mini-projet-python" id="toc-mini-projet-python" class="nav-link" data-scroll-target="#mini-projet-python">Mini-projet Python</a></li>
+  <li><a href="#mini-projet-python-bases-coordonnées-et-dimension" id="toc-mini-projet-python-bases-coordonnées-et-dimension" class="nav-link" data-scroll-target="#mini-projet-python-bases-coordonnées-et-dimension">Mini-projet Python : bases, coordonnées et dimension</a></li>
   <li><a href="#pour-aller-plus-loin" id="toc-pour-aller-plus-loin" class="nav-link" data-scroll-target="#pour-aller-plus-loin">Pour aller plus loin</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/TifaniohMF/math-libre/edit/main/algebre-lineaire/04-bases-et-dimension.qmd" class="toc-action"><i class="bi bi-github"></i>Modifier cette page</a></li><li><a href="https://github.com/TifaniohMF/math-libre/issues/new" class="toc-action"><i class="bi empty"></i>Faire part d'un problème</a></li></ul></div></nav>
@@ -275,7 +360,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Fil d'Ariane"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../algebre-lineaire/01-systemes-lineaires.html">Niveau 1 (L1)</a></li><li class="breadcrumb-item"><a href="../algebre-lineaire/04-bases-et-dimension.html">Chapitre 4 : Bases et dimension</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">Chapitre 4 : Bases et dimension</h1>
-<p class="subtitle lead">L1 · environ 4 h · Prérequis : chapitre 3</p>
+<p class="subtitle lead">L1 · environ 5 h · Prérequis : chapitres 1 à 3</p>
 </div>
 
 
@@ -292,49 +377,284 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="objectifs" class="level2">
+<h2 class="anchored" data-anchor-id="objectifs">Objectifs</h2>
+<p>À la fin de ce chapitre, tu sais :</p>
+<ul>
+<li>décider si une famille de vecteurs est libre, génératrice, ou une base ;</li>
+<li>calculer des coordonnées dans une base ;</li>
+<li>déterminer la dimension d’un espace ou d’un sous-espace, et en donner une base ;</li>
+<li>utiliser la formule de Grassmann et le rang d’une famille.</li>
+</ul>
+</section>
+<section id="cours" class="level2">
+<h2 class="anchored" data-anchor-id="cours">Cours</h2>
+<section id="familles-libres-et-liées" class="level3">
+<h3 class="anchored" data-anchor-id="familles-libres-et-liées">Familles libres et liées</h3>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Chapitre à rédiger
+<span class="screen-reader-only">Note</span>Définition
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Ce chapitre est un squelette. Pour l’écrire, copie la structure du <a href="../algebre-lineaire/01-systemes-lineaires.html">chapitre 1</a> et du <a href="https://github.com/VOTRE-NOM/maths-libre/blob/main/modele/modele-fiche.qmd">modèle de fiche</a>, puis lis la page <a href="../contribuer.html">Contribuer</a>.</p>
+<p>Une famille <span class="math inline">(v_1,\dots,v_p)</span> de vecteurs de <span class="math inline">E</span> est <strong>libre</strong> si <span class="math display">
+\lambda_1v_1+\dots+\lambda_pv_p=0\ \Longrightarrow\ \lambda_1=\dots=\lambda_p=0.
+</span> Elle est <strong>liée</strong> dans le cas contraire : il existe une combinaison linéaire nulle dont les coefficients ne sont <strong>pas tous nuls</strong>.</p>
 </div>
 </div>
-<section id="objectifs" class="level2">
-<h2 class="anchored" data-anchor-id="objectifs">Objectifs</h2>
+<p>Quelques faits utiles :</p>
 <ul>
-<li>Décider si une famille est libre, génératrice ou une base</li>
-<li>Calculer la dimension d’un espace et le rang d’une famille</li>
+<li>une famille qui contient le vecteur nul est liée ;</li>
+<li>deux vecteurs sont liés si et seulement s’ils sont colinéaires ;</li>
+<li>toute sous-famille d’une famille libre est libre ;</li>
+<li>une famille liée reste liée si on lui ajoute des vecteurs.</li>
 </ul>
 </section>
-<section id="cours" class="level2">
-<h2 class="anchored" data-anchor-id="cours">Cours</h2>
-<p><em>À rédiger.</em></p>
+<section id="familles-génératrices-et-bases" class="level3">
+<h3 class="anchored" data-anchor-id="familles-génératrices-et-bases">Familles génératrices et bases</h3>
+<p>Une famille <span class="math inline">(v_1,\dots,v_p)</span> est <strong>génératrice</strong> de <span class="math inline">E</span> si <span class="math inline">\operatorname{Vect}(v_1,\dots,v_p)=E</span> (chapitre 3).</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Définition
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Une <strong>base</strong> de <span class="math inline">E</span> est une famille à la fois <strong>libre</strong> et <strong>génératrice</strong>.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Astuce</span>Théorème (coordonnées)
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><span class="math inline">(e_1,\dots,e_n)</span> est une base de <span class="math inline">E</span> si et seulement si tout vecteur <span class="math inline">x\in E</span> s’écrit <strong>de façon unique</strong> <span class="math display">
+x=x_1e_1+\dots+x_ne_n.
+</span> Les réels <span class="math inline">(x_1,\dots,x_n)</span> sont les <strong>coordonnées</strong> de <span class="math inline">x</span> dans cette base. L’<strong>ordre</strong> des vecteurs de la base compte.</p>
+</div>
+</div>
+<p><strong>Bases usuelles :</strong></p>
+<ul>
+<li><span class="math inline">\mathbb{R}^n</span> : la base canonique <span class="math inline">e_1=(1,0,\dots,0),\ \dots,\ e_n=(0,\dots,0,1)</span> ;</li>
+<li><span class="math inline">\mathbb{R}_n[X]</span> (polynômes de degré <span class="math inline">\le n</span>) : <span class="math inline">(1,X,\dots,X^n)</span> ;</li>
+<li><span class="math inline">\mathcal{M}_{n,p}(\mathbb{R})</span> : les <span class="math inline">np</span> matrices <span class="math inline">E_{ij}</span> qui ont un <span class="math inline">1</span> en position <span class="math inline">(i,j)</span> et des <span class="math inline">0</span> ailleurs.</li>
+</ul>
 </section>
-<section id="exemples" class="level2">
-<h2 class="anchored" data-anchor-id="exemples">Exemples</h2>
-<p><em>À rédiger.</em></p>
+<section id="dimension" class="level3">
+<h3 class="anchored" data-anchor-id="dimension">Dimension</h3>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Astuce</span>Théorème (admis)
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Si <span class="math inline">E</span> possède une famille génératrice finie, alors toutes ses bases ont <strong>le même nombre d’éléments</strong>. Ce nombre est la <strong>dimension</strong> de <span class="math inline">E</span>, notée <span class="math inline">\dim E</span>.</p>
+</div>
+</div>
+<p>Ainsi <span class="math inline">\dim\mathbb{R}^n=n</span>, <span class="math inline">\dim\mathbb{R}_n[X]=n+1</span> et <span class="math inline">\dim\mathcal{M}_{n,p}(\mathbb{R})=np</span>.</p>
+<p>Si <span class="math inline">\dim E=n</span>, alors :</p>
+<ul>
+<li>toute famille libre a <strong>au plus</strong> <span class="math inline">n</span> éléments, toute famille génératrice en a <strong>au moins</strong> <span class="math inline">n</span> ;</li>
+<li>pour une famille de <strong>exactement <span class="math inline">n</span> vecteurs</strong>, les trois propriétés « libre », « génératrice » et « base » sont <strong>équivalentes</strong> ;</li>
+<li>(<em>base incomplète, admis</em>) toute famille libre peut être complétée en une base ;</li>
+<li>(<em>extraction, admis</em>) de toute famille génératrice on peut extraire une base.</li>
+</ul>
+<p>Pour un sous-espace <span class="math inline">F</span> de <span class="math inline">E</span> : <span class="math inline">\dim F\le\dim E</span>, avec égalité si et seulement si <span class="math inline">F=E</span>.</p>
+</section>
+<section id="formule-de-grassmann" class="level3">
+<h3 class="anchored" data-anchor-id="formule-de-grassmann">Formule de Grassmann</h3>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Astuce</span>Théorème
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Si <span class="math inline">F</span> et <span class="math inline">G</span> sont deux sous-espaces de dimension finie, <span class="math display">
+\dim(F+G)=\dim F+\dim G-\dim(F\cap G).
+</span> En particulier, la somme est directe si et seulement si <span class="math inline">\dim(F+G)=\dim F+\dim G</span>.</p>
+</div>
+</div>
+</section>
+<section id="rang-dune-famille-et-dune-matrice" class="level3">
+<h3 class="anchored" data-anchor-id="rang-dune-famille-et-dune-matrice">Rang d’une famille et d’une matrice</h3>
+<p>Le <strong>rang</strong> d’une famille est la dimension du sous-espace qu’elle engendre : <span class="math inline">\operatorname{rg}(v_1,\dots,v_p)=\dim\operatorname{Vect}(v_1,\dots,v_p)</span>.</p>
+<p>Le <strong>rang d’une matrice</strong> est le rang de la famille de ses colonnes. On le lit avec le pivot (chapitre 1) : c’est le <strong>nombre de pivots</strong>.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Astuce</span>Méthode : tester si une famille de <span class="math inline">\mathbb{R}^n</span> est libre
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>On place les vecteurs en <strong>colonnes</strong> d’une matrice <span class="math inline">A</span>. La famille est libre si et seulement si le système homogène <span class="math inline">AX=0</span> n’a que la solution nulle, c’est-à-dire si et seulement si <span class="math inline">\operatorname{rg}A=p</span> (le nombre de vecteurs).</p>
+</div>
+</div>
+</section>
+</section>
+<section id="exemple-résolu" class="level2">
+<h2 class="anchored" data-anchor-id="exemple-résolu">Exemple résolu</h2>
+<p>La famille <span class="math inline">v_1=(1,2,1)</span>, <span class="math inline">v_2=(2,1,0)</span>, <span class="math inline">v_3=(1,-1,-1)</span> de <span class="math inline">\mathbb{R}^3</span> est-elle libre ?</p>
+<p>Cherchons <span class="math inline">\lambda,\mu,\nu</span> tels que <span class="math inline">\lambda v_1+\mu v_2+\nu v_3=0</span> : <span class="math display">
+\begin{cases}
+\lambda+2\mu+\nu=0\\
+2\lambda+\mu-\nu=0\\
+\lambda-\nu=0
+\end{cases}
+</span> La troisième équation donne <span class="math inline">\nu=\lambda</span>. La première devient <span class="math inline">2\lambda+2\mu=0</span>, donc <span class="math inline">\mu=-\lambda</span>. La deuxième est alors vérifiée : <span class="math inline">2\lambda-\lambda-\lambda=0</span>.</p>
+<p>Il y a donc une infinité de solutions <span class="math inline">(\lambda,\mu,\nu)=(t,-t,t)</span>. Avec <span class="math inline">t=1</span> : <span class="math display">
+v_1-v_2+v_3=0.
+</span> La famille est <strong>liée</strong>, bien que ses vecteurs soient deux à deux non colinéaires. Comme <span class="math inline">v_3=v_2-v_1</span>, on a <span class="math inline">\operatorname{Vect}(v_1,v_2,v_3)=\operatorname{Vect}(v_1,v_2)</span>. Et <span class="math inline">(v_1,v_2)</span> est libre (non colinéaires), donc c’est une <strong>base</strong> de ce sous-espace, qui est de dimension <span class="math inline">2</span> (le rang de la famille).</p>
 </section>
 <section id="exercices" class="level2">
 <h2 class="anchored" data-anchor-id="exercices">Exercices</h2>
-<p><em>À rédiger : 3 exercices (★, ★★, ★★★) avec corrigés dans des blocs <code>&lt;details&gt;</code>.</em></p>
+<p><strong>Exercice 1 (★)</strong> Montrer que <span class="math inline">\bigl((1,1),(1,2)\bigr)</span> est une base de <span class="math inline">\mathbb{R}^2</span> et calculer les coordonnées de <span class="math inline">(3,5)</span> dans cette base.</p>
+<details>
+<summary>
+Corrigé
+</summary>
+<p><em>Libre.</em> Si <span class="math inline">\lambda(1,1)+\mu(1,2)=0</span>, alors <span class="math inline">\lambda+\mu=0</span> et <span class="math inline">\lambda+2\mu=0</span>. En soustrayant, <span class="math inline">\mu=0</span>, puis <span class="math inline">\lambda=0</span>.</p>
+<p>Comme <span class="math inline">\dim\mathbb{R}^2=2</span> et que la famille est libre avec <span class="math inline">2</span> vecteurs, c’est une base.</p>
+<p><em>Coordonnées.</em> On cherche <span class="math inline">a,b</span> tels que <span class="math inline">a(1,1)+b(1,2)=(3,5)</span> : <span class="math display">
+\begin{cases}a+b=3\\a+2b=5\end{cases}
+\ \Longrightarrow\ b=2,\ a=1.
+</span> Les coordonnées de <span class="math inline">(3,5)</span> sont <span class="math inline">(1,2)</span>.</p>
+</details>
+<p><strong>Exercice 2 (★★)</strong> Déterminer une base et la dimension de <span class="math inline">F=\{(x,y,z,t)\in\mathbb{R}^4\;:\;x+y=0\ \text{et}\ z-t=0\}</span>.</p>
+<details>
+<summary>
+Corrigé
+</summary>
+<p>Un vecteur de <span class="math inline">F</span> vérifie <span class="math inline">y=-x</span> et <span class="math inline">t=z</span> ; il s’écrit <span class="math display">
+(x,-x,z,z)=x\,(1,-1,0,0)+z\,(0,0,1,1).
+</span> Donc <span class="math inline">F=\operatorname{Vect}\bigl((1,-1,0,0),(0,0,1,1)\bigr)</span>. Ces deux vecteurs ne sont pas colinéaires, donc la famille est libre : c’est une base de <span class="math inline">F</span> et <span class="math inline">\dim F=2</span>.</p>
+<p><em>Vérification :</em> <span class="math inline">4</span> inconnues et <span class="math inline">2</span> équations indépendantes donnent <span class="math inline">4-2=2</span>.</p>
+</details>
+<p><strong>Exercice 3 (★★)</strong> Dans <span class="math inline">\mathbb{R}^3</span>, soit <span class="math inline">F=\operatorname{Vect}\bigl((1,0,1),(0,1,1)\bigr)</span> et <span class="math inline">G=\{(x,y,z)\;:\;x=y\}</span>. Calculer <span class="math inline">\dim F</span>, <span class="math inline">\dim G</span>, <span class="math inline">\dim(F\cap G)</span> puis <span class="math inline">\dim(F+G)</span>. La somme est-elle directe ?</p>
+<details>
+<summary>
+Corrigé
+</summary>
+<ul>
+<li><span class="math inline">\dim F=2</span> : les deux vecteurs générateurs ne sont pas colinéaires, donc ils forment une base.</li>
+<li><span class="math inline">\dim G=2</span> : <span class="math inline">(x,x,z)=x(1,1,0)+z(0,0,1)</span>, base <span class="math inline">\bigl((1,1,0),(0,0,1)\bigr)</span>.</li>
+<li><span class="math inline">F\cap G</span> : un vecteur <span class="math inline">(x,y,z)</span> de <span class="math inline">F</span> vérifie <span class="math inline">z=x+y</span>, et de <span class="math inline">G</span> vérifie <span class="math inline">x=y</span>. Donc <span class="math inline">(x,x,2x)=x(1,1,2)</span>, et <span class="math inline">\dim(F\cap G)=1</span>.</li>
+</ul>
+<p>Par la formule de Grassmann : <span class="math inline">\dim(F+G)=2+2-1=3=\dim\mathbb{R}^3</span>, donc <span class="math inline">F+G=\mathbb{R}^3</span>.</p>
+<p>Comme <span class="math inline">F\cap G\neq\{0\}</span>, la somme n’est <strong>pas directe</strong> : <span class="math inline">F</span> et <span class="math inline">G</span> ne sont pas supplémentaires.</p>
+</details>
 </section>
 <section id="erreurs-fréquentes" class="level2">
 <h2 class="anchored" data-anchor-id="erreurs-fréquentes">Erreurs fréquentes</h2>
-<p><em>À rédiger.</em></p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Avertissement</span>À éviter
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>Croire que « deux à deux non colinéaires » suffit pour être libre : dans l’exemple résolu, les trois vecteurs sont deux à deux non colinéaires et pourtant liés.</li>
+<li>Dire qu’une famille de <span class="math inline">n</span> vecteurs de <span class="math inline">\mathbb{R}^n</span> est une base sans rien vérifier : il faut qu’elle soit <strong>libre</strong> (ou génératrice).</li>
+<li>Appliquer « <span class="math inline">n</span> vecteurs libres, donc base » sans connaître <span class="math inline">\dim E</span>.</li>
+<li>Conclure qu’une famille est liée dès qu’on trouve des coefficients <span class="math inline">\lambda_i</span> : ils doivent être <strong>non tous nuls</strong> (la solution <span class="math inline">0,\dots,0</span> existe toujours).</li>
+<li>Changer l’<strong>ordre</strong> des vecteurs de la base en donnant des coordonnées : <span class="math inline">(1,2)</span> n’est pas <span class="math inline">(2,1)</span>.</li>
+<li>Mal compter la dimension d’un sous-espace défini par des équations : <span class="math inline">\{x+y=0\}</span> dans <span class="math inline">\mathbb{R}^3</span> est de dimension <span class="math inline">3-1=2</span>, pas <span class="math inline">1</span>. Et il faut que les équations soient <strong>indépendantes</strong>.</li>
+</ul>
+</div>
+</div>
 </section>
-<section id="mini-projet-python" class="level2">
-<h2 class="anchored" data-anchor-id="mini-projet-python">Mini-projet Python</h2>
-<p><em>Idée : Extraire une base d’une famille génératrice avec SymPy.</em></p>
+<section id="mini-projet-python-bases-coordonnées-et-dimension" class="level2">
+<h2 class="anchored" data-anchor-id="mini-projet-python-bases-coordonnées-et-dimension">Mini-projet Python : bases, coordonnées et dimension</h2>
+<div id="43b7773e" class="cell" data-execution_count="1">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> rang(vecteurs):</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Rang d'une famille de vecteurs (liste de listes)."""</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> np.linalg.matrix_rank(np.array(vecteurs, dtype<span class="op">=</span><span class="bu">float</span>))</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> est_libre(famille):</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Libre si le rang est égal au nombre de vecteurs."""</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> rang(famille) <span class="op">==</span> <span class="bu">len</span>(famille)</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> extraire_base(famille):</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Garde, dans l'ordre, chaque vecteur qui n'est pas combinaison des précédents."""</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>    base <span class="op">=</span> []</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> v <span class="kw">in</span> famille:</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>        candidat <span class="op">=</span> base <span class="op">+</span> [v]</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> est_libre(candidat):</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>            base <span class="op">=</span> candidat</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> base</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> coordonnees(v, base):</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Coordonnées de v dans la base (les vecteurs de la base sont mis en colonnes)."""</span></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>    B <span class="op">=</span> np.array(base, dtype<span class="op">=</span><span class="bu">float</span>).T</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>    x, <span class="op">*</span>_ <span class="op">=</span> np.linalg.lstsq(B, np.array(v, dtype<span class="op">=</span><span class="bu">float</span>), rcond<span class="op">=</span><span class="va">None</span>)</span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="kw">not</span> np.allclose(B <span class="op">@</span> x, v):</span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>        <span class="cf">raise</span> <span class="pp">ValueError</span>(<span class="st">"v n'est pas dans le sous-espace engendré par la base"</span>)</span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> x</span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a><span class="co"># Exemple résolu : famille liée, de rang 2</span></span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>famille <span class="op">=</span> [[<span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">1</span>], [<span class="dv">2</span>, <span class="dv">1</span>, <span class="dv">0</span>], [<span class="dv">1</span>, <span class="op">-</span><span class="dv">1</span>, <span class="op">-</span><span class="dv">1</span>]]</span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Libre ?"</span>, est_libre(famille))                <span class="co"># False</span></span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Rang :"</span>, rang(famille))                      <span class="co"># 2</span></span>
+<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Base extraite :"</span>, extraire_base(famille))    <span class="co"># les deux premiers vecteurs</span></span>
+<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a><span class="co"># Exercice 1 : coordonnées de (3,5) dans la base ((1,1),(1,2))</span></span>
+<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(coordonnees([<span class="dv">3</span>, <span class="dv">5</span>], [[<span class="dv">1</span>, <span class="dv">1</span>], [<span class="dv">1</span>, <span class="dv">2</span>]]))        <span class="co"># [1. 2.]</span></span>
+<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a><span class="co"># Exercice 3 : formule de Grassmann</span></span>
+<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a>F <span class="op">=</span> [[<span class="dv">1</span>, <span class="dv">0</span>, <span class="dv">1</span>], [<span class="dv">0</span>, <span class="dv">1</span>, <span class="dv">1</span>]]</span>
+<span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> [[<span class="dv">1</span>, <span class="dv">1</span>, <span class="dv">0</span>], [<span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">1</span>]]</span>
+<span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a>dim_somme <span class="op">=</span> rang(F <span class="op">+</span> G)</span>
+<span id="cb1-41"><a href="#cb1-41" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"dim(F+G) ="</span>, dim_somme, <span class="st">" dim(F∩G) ="</span>, rang(F) <span class="op">+</span> rang(G) <span class="op">-</span> dim_somme)</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Libre ? False
+Rang : 2
+Base extraite : [[1, 2, 1], [2, 1, 0]]
+[1. 2.]
+dim(F+G) = 3  dim(F∩G) = 1</code></pre>
+</div>
+</div>
+<p><strong>À faire :</strong></p>
+<ol type="1">
+<li>Teste <code>est_libre</code> sur la base canonique de <span class="math inline">\mathbb{R}^3</span>, puis sur une famille contenant le vecteur nul.</li>
+<li>Dans l’exercice 1, remplace <span class="math inline">(3,5)</span> par un vecteur de ton choix et vérifie le résultat à la main.</li>
+<li>Que renvoie <code>coordonnees([1, 2, 3], [[1, 0, 0], [0, 1, 0]])</code> ? Pourquoi une erreur ?</li>
+</ol>
 </section>
 <section id="pour-aller-plus-loin" class="level2">
 <h2 class="anchored" data-anchor-id="pour-aller-plus-loin">Pour aller plus loin</h2>
-<p>Voir la page <a href="../ressources/index.html">Ressources</a>.</p>
+<ul>
+<li><strong>Cours</strong> : Exo7, « Algèbre linéaire », chapitres sur les familles libres, génératrices et la dimension (voir la page <a href="../ressources/index.html">Ressources</a>).</li>
+<li><strong>Vidéo</strong> : 3Blue1Brown, « Essence of linear algebra » (bases, indépendance linéaire et espace engendré).</li>
+<li><strong>Exercices</strong> : fiches d’exercices d’Exo7 sur les espaces vectoriels de dimension finie.</li>
+</ul>
 
 
 </section>
