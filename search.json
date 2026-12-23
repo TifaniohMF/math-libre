@@ -158,7 +158,7 @@
     "href": "algebre-lineaire/index.html#plan-du-parcours",
     "title": "Parcours d’algèbre linéaire",
     "section": "Plan du parcours",
-    "text": "Plan du parcours\n\nNiveau 1 : L1\n\n\n\nChapitre\nObjectif principal\n\n\n\n\n1. Systèmes linéaires\nRésoudre et discuter un système avec le pivot de Gauss\n\n\n2. Calcul matriciel\nProduit, inverse, transposée\n\n\n3. Espaces vectoriels\nSous-espaces, combinaisons linéaires\n\n\n4. Bases et dimension\nFamilles libres, génératrices, dimension\n\n\n5. Applications linéaires\nNoyau, image, théorème du rang\n\n\n6. Déterminants\nCalcul, propriétés, inversibilité\n\n\n\n\n\nNiveau 2 : L2\n\n\n\nChapitre\nObjectif principal\n\n\n\n\n7. Diagonalisation\nValeurs et vecteurs propres\n\n\n8. Espaces euclidiens\nOrthogonalité, Gram-Schmidt\n\n\n9. Théorème spectral\nMatrices symétriques\n\n\n\n\n\nNiveau 3 : L3 à M1\n\n\n\nChapitre\nObjectif principal\n\n\n\n\n10. Trigonalisation et Jordan\nPolynôme minimal, Cayley-Hamilton\n\n\n11. SVD et moindres carrés\nDécomposition en valeurs singulières, régression\n\n\n12. Algèbre linéaire numérique\nLU, conditionnement, PageRank\n\n\n\n\n\n\n\n\n\nNoteÉtat d’avancement\n\n\n\nLes chapitres 1 à 4 sont rédigés et servent de modèle. Les autres sont à écrire : voir la page Contribuer.",
+    "text": "Plan du parcours\n\nNiveau 1 : L1\n\n\n\nChapitre\nObjectif principal\n\n\n\n\n1. Systèmes linéaires\nRésoudre et discuter un système avec le pivot de Gauss\n\n\n2. Calcul matriciel\nProduit, inverse, transposée\n\n\n3. Espaces vectoriels\nSous-espaces, combinaisons linéaires\n\n\n4. Bases et dimension\nFamilles libres, génératrices, dimension\n\n\n5. Applications linéaires\nNoyau, image, théorème du rang\n\n\n6. Déterminants\nCalcul, propriétés, inversibilité\n\n\n\n\n\nNiveau 2 : L2\n\n\n\nChapitre\nObjectif principal\n\n\n\n\n7. Diagonalisation\nValeurs et vecteurs propres\n\n\n8. Espaces euclidiens\nOrthogonalité, Gram-Schmidt\n\n\n9. Théorème spectral\nMatrices symétriques\n\n\n\n\n\nNiveau 3 : L3 à M1\n\n\n\nChapitre\nObjectif principal\n\n\n\n\n10. Trigonalisation et Jordan\nPolynôme minimal, Cayley-Hamilton\n\n\n11. SVD et moindres carrés\nDécomposition en valeurs singulières, régression\n\n\n12. Algèbre linéaire numérique\nLU, conditionnement, PageRank\n\n\n\n\n\n\n\n\n\nNoteÉtat d’avancement\n\n\n\nLes chapitres 1 à 5 sont rédigés et servent de modèle. Les autres sont à écrire : voir la page Contribuer.",
     "crumbs": [
       "Parcours",
       "Parcours d'algèbre linéaire"
@@ -468,7 +468,7 @@
     "href": "algebre-lineaire/05-applications-lineaires.html",
     "title": "Chapitre 5 : Applications linéaires",
     "section": "",
-    "text": "NoteChapitre à rédiger\n\n\n\nCe chapitre est un squelette. Pour l’écrire, copie la structure du chapitre 1 et du modèle de fiche, puis lis la page Contribuer.",
+    "text": "À la fin de ce chapitre, tu sais :\n\nreconnaître et démontrer qu’une application est linéaire ;\ncalculer le noyau et l’image d’une application linéaire ;\ncaractériser l’injectivité et la surjectivité avec le noyau et l’image ;\nappliquer le théorème du rang ;\npasser d’une application linéaire à sa matrice, et inversement.",
     "crumbs": [
       "Parcours",
       "Niveau 1 (L1)",
@@ -479,8 +479,8 @@
     "objectID": "algebre-lineaire/05-applications-lineaires.html#objectifs",
     "href": "algebre-lineaire/05-applications-lineaires.html#objectifs",
     "title": "Chapitre 5 : Applications linéaires",
-    "section": "Objectifs",
-    "text": "Objectifs\n\nDéterminer noyau et image d’une application linéaire\nAppliquer le théorème du rang",
+    "section": "",
+    "text": "À la fin de ce chapitre, tu sais :\n\nreconnaître et démontrer qu’une application est linéaire ;\ncalculer le noyau et l’image d’une application linéaire ;\ncaractériser l’injectivité et la surjectivité avec le noyau et l’image ;\nappliquer le théorème du rang ;\npasser d’une application linéaire à sa matrice, et inversement.",
     "crumbs": [
       "Parcours",
       "Niveau 1 (L1)",
@@ -492,7 +492,7 @@
     "href": "algebre-lineaire/05-applications-lineaires.html#cours",
     "title": "Chapitre 5 : Applications linéaires",
     "section": "Cours",
-    "text": "Cours\nÀ rédiger.",
+    "text": "Cours\n\nApplications linéaires\n\n\n\n\n\n\nNoteDéfinition\n\n\n\nSoient E et F deux espaces vectoriels. Une application f:E\\to F est linéaire si, pour tous x,y\\in E et \\lambda,\\mu\\in\\mathbb{R}, \nf(\\lambda x+\\mu y)=\\lambda f(x)+\\mu f(y).\n\n\n\nOn en déduit immédiatement f(0)=0 : c’est le test le plus rapide pour éliminer une candidate.\nExemples :\n\nf:\\mathbb{R}^2\\to\\mathbb{R}^2, f(x,y)=(2x-y,\\ x+3y) est linéaire ;\nX\\mapsto AX, de \\mathbb{R}^p dans \\mathbb{R}^n, pour toute matrice A de taille n\\times p ;\nla dérivation P\\mapsto P', de \\mathbb{R}_2[X] dans \\mathbb{R}_1[X] ;\nx\\mapsto x+1 n’est pas linéaire (elle est affine : f(0)\\neq0), ni x\\mapsto x^2.\n\n\n\nNoyau et image\n\n\n\n\n\n\nNoteDéfinition\n\n\n\nPour f:E\\to F linéaire : \n\\operatorname{Ker}f=\\{x\\in E\\;:\\;f(x)=0\\},\\qquad\n\\operatorname{Im}f=\\{f(x)\\;:\\;x\\in E\\}.\n Le noyau est une partie de l’espace de départ E, l’image une partie de l’espace d’arrivée F.\n\n\nCe sont des sous-espaces vectoriels (de E et de F respectivement). Par exemple, si x,y\\in\\operatorname{Ker}f, alors f(\\lambda x+\\mu y)=\\lambda f(x)+\\mu f(y)=0, donc \\lambda x+\\mu y\\in\\operatorname{Ker}f.\n\n\n\n\n\n\nAstuceThéorème (injectivité, surjectivité)\n\n\n\n\nf est injective si et seulement si \\operatorname{Ker}f=\\{0\\}.\nf est surjective si et seulement si \\operatorname{Im}f=F.\nSi (e_1,\\dots,e_p) est une base de E, alors \\operatorname{Im}f=\\operatorname{Vect}\\bigl(f(e_1),\\dots,f(e_p)\\bigr).\n\n\n\nLe rang de f est \\operatorname{rg}f=\\dim\\operatorname{Im}f.\n\n\nThéorème du rang\n\n\n\n\n\n\nAstuceThéorème du rang\n\n\n\nSi E est de dimension finie, \n\\dim E=\\dim\\operatorname{Ker}f+\\operatorname{rg}f.\n\n\n\nIdée de la preuve. On prend une base de \\operatorname{Ker}f et on la complète en une base de E (base incomplète, chapitre 4). Les images des vecteurs ajoutés forment une base de \\operatorname{Im}f.\nConséquence. Si \\dim E=\\dim F=n, alors f est injective \\iff surjective \\iff bijective. Cette équivalence est fausse si \\dim E\\neq\\dim F.\n\n\nMatrice d’une application linéaire\nSoit f:\\mathbb{R}^p\\to\\mathbb{R}^n linéaire et (e_1,\\dots,e_p) la base canonique de \\mathbb{R}^p. La matrice de f est la matrice A de taille n\\times p dont la j-ième colonne est f(e_j). Alors \nf(x)=Ax\\quad\\text{pour tout }x\\in\\mathbb{R}^p.\n\nTout le travail du chapitre 1 s’applique alors :\n\n\\operatorname{Ker}f est l’ensemble des solutions du système homogène AX=0 ;\n\\operatorname{Im}f est le sous-espace engendré par les colonnes de A ;\n\\operatorname{rg}f est le nombre de pivots de A ;\ng\\circ f a pour matrice le produit BA (chapitre 2), et f est bijective si et seulement si A est inversible.\n\n\n\n\n\n\n\nAstuceMéthode : noyau et image à partir de la matrice\n\n\n\nOn échelonne A par le pivot.\n\nNoyau : on résout AX=0. Chaque inconnue libre (sans pivot) donne un vecteur de la base du noyau, donc \\dim\\operatorname{Ker}f= nombre d’inconnues libres.\nImage : les colonnes de A correspondant aux pivots forment une base de \\operatorname{Im}f (on prend les colonnes de A d’origine, pas celles de la forme échelonnée).",
     "crumbs": [
       "Parcours",
       "Niveau 1 (L1)",
@@ -500,11 +500,11 @@
     ]
   },
   {
-    "objectID": "algebre-lineaire/05-applications-lineaires.html#exemples",
-    "href": "algebre-lineaire/05-applications-lineaires.html#exemples",
+    "objectID": "algebre-lineaire/05-applications-lineaires.html#exemple-résolu",
+    "href": "algebre-lineaire/05-applications-lineaires.html#exemple-résolu",
     "title": "Chapitre 5 : Applications linéaires",
-    "section": "Exemples",
-    "text": "Exemples\nÀ rédiger.",
+    "section": "Exemple résolu",
+    "text": "Exemple résolu\nSoit f:\\mathbb{R}^3\\to\\mathbb{R}^3, f(x,y,z)=(x+y,\\ y+z,\\ x-z). Sa matrice est \nA=\\begin{pmatrix}1&1&0\\\\0&1&1\\\\1&0&-1\\end{pmatrix}.\n\nNoyau. On résout x+y=0, y+z=0, x-z=0. Alors y=-x, puis z=-y=x, et la troisième équation est vérifiée. Donc \n\\operatorname{Ker}f=\\{(x,-x,x)\\}=\\operatorname{Vect}\\bigl((1,-1,1)\\bigr),\\qquad\\dim\\operatorname{Ker}f=1.\n\nRang. Par le théorème du rang, \\operatorname{rg}f=3-1=2.\nImage. \\operatorname{Im}f=\\operatorname{Vect}\\bigl(f(e_1),f(e_2),f(e_3)\\bigr)=\\operatorname{Vect}\\bigl((1,0,1),(1,1,0),(0,1,-1)\\bigr). Comme (0,1,-1)=(1,1,0)-(1,0,1), le troisième vecteur est redondant, et \\bigl((1,0,1),(1,1,0)\\bigr) est une base de l’image. On vérifie \\dim=2.\nOn peut même donner une équation : \\alpha(1,0,1)+\\beta(1,1,0)=(\\alpha+\\beta,\\ \\beta,\\ \\alpha), donc \\operatorname{Im}f=\\{(a,b,c)\\;:\\;a-b-c=0\\}.\nConclusion. f n’est pas injective (\\operatorname{Ker}f\\neq\\{0\\}) et pas surjective (\\operatorname{rg}f=2&lt;3). Pour un endomorphisme de \\mathbb{R}^3, c’est cohérent : injective et surjective vont ensemble.",
     "crumbs": [
       "Parcours",
       "Niveau 1 (L1)",
@@ -516,7 +516,7 @@
     "href": "algebre-lineaire/05-applications-lineaires.html#exercices",
     "title": "Chapitre 5 : Applications linéaires",
     "section": "Exercices",
-    "text": "Exercices\nÀ rédiger : 3 exercices (★, ★★, ★★★) avec corrigés dans des blocs &lt;details&gt;.",
+    "text": "Exercices\nExercice 1 (★) Parmi les applications suivantes de \\mathbb{R}^2 dans \\mathbb{R}^2, lesquelles sont linéaires ? f_1(x,y)=(2x-y,\\ x+3y), f_2(x,y)=(x+1,\\ y), f_3(x,y)=(xy,\\ x).\n\n\nCorrigé\n\n\nf_1 est linéaire. Chaque composante est une combinaison linéaire de x et y : f_1(X)=AX avec A=\\begin{pmatrix}2&-1\\\\1&3\\end{pmatrix}.\nf_2 ne l’est pas. f_2(0,0)=(1,0)\\neq(0,0).\nf_3 ne l’est pas. f_3(1,1)=(1,1) et f_3(2,2)=(4,2), alors que 2f_3(1,1)=(2,2)\\neq(4,2) : la propriété f(2u)=2f(u) échoue.\n\n\nExercice 2 (★★) Soit f:\\mathbb{R}^3\\to\\mathbb{R}^2, f(x,y,z)=(x+2y-z,\\ 2x+4y+z). Déterminer une base de \\operatorname{Ker}f, le rang de f, puis dire si f est injective, surjective.\n\n\nCorrigé\n\nLa matrice est A=\\begin{pmatrix}1&2&-1\\\\2&4&1\\end{pmatrix}.\nNoyau. On résout x+2y-z=0 et 2x+4y+z=0. En additionnant : 3x+6y=0, donc x=-2y. Puis z=x+2y=0. Donc \n\\operatorname{Ker}f=\\{(-2y,\\ y,\\ 0)\\}=\\operatorname{Vect}\\bigl((-2,1,0)\\bigr),\\qquad\\dim\\operatorname{Ker}f=1.\n\nRang. \\operatorname{rg}f=3-1=2.\nConclusion. \\operatorname{Ker}f\\neq\\{0\\} : f n’est pas injective. \\operatorname{Im}f est de dimension 2=\\dim\\mathbb{R}^2 : \\operatorname{Im}f=\\mathbb{R}^2, donc f est surjective. (Ici \\dim E\\neq\\dim F : surjective sans être injective.)\n\nExercice 3 (★★★) Soit f un endomorphisme d’un espace E de dimension n tel que f\\circ f=0. Montrer que \\operatorname{Im}f\\subset\\operatorname{Ker}f, puis que \\operatorname{rg}f\\le\\dfrac n2.\n\n\nCorrigé\n\nInclusion. Soit y\\in\\operatorname{Im}f : il existe x tel que y=f(x). Alors f(y)=f(f(x))=0, donc y\\in\\operatorname{Ker}f.\nRang. Comme \\operatorname{Im}f est un sous-espace de \\operatorname{Ker}f, on a \\operatorname{rg}f=\\dim\\operatorname{Im}f\\le\\dim\\operatorname{Ker}f. Par le théorème du rang, \\dim\\operatorname{Ker}f=n-\\operatorname{rg}f. Donc \n\\operatorname{rg}f\\le n-\\operatorname{rg}f\\ \\Longrightarrow\\ 2\\operatorname{rg}f\\le n\\ \\Longrightarrow\\ \\operatorname{rg}f\\le\\frac n2.",
     "crumbs": [
       "Parcours",
       "Niveau 1 (L1)",
@@ -528,7 +528,7 @@
     "href": "algebre-lineaire/05-applications-lineaires.html#erreurs-fréquentes",
     "title": "Chapitre 5 : Applications linéaires",
     "section": "Erreurs fréquentes",
-    "text": "Erreurs fréquentes\nÀ rédiger.",
+    "text": "Erreurs fréquentes\n\n\n\n\n\n\nAvertissementÀ éviter\n\n\n\n\nCroire que x\\mapsto x+1 est linéaire : une application linéaire envoie toujours 0 sur 0.\nMélanger les espaces : le noyau est dans l’espace de départ, l’image dans l’espace d’arrivée.\nÉcrire le théorème du rang avec \\dim F : c’est \\dim E=\\dim\\operatorname{Ker}f+\\operatorname{rg}f.\nAffirmer « injective \\iff surjective » quand \\dim E\\neq\\dim F (par exemple \\mathbb{R}^2\\to\\mathbb{R}^3 peut être injective sans être surjective).\nÉcrire les f(e_j) en lignes au lieu de colonnes dans la matrice.\nPrendre pour base de l’image toute la famille \\bigl(f(e_1),\\dots,f(e_p)\\bigr) sans vérifier qu’elle est libre : c’est seulement une famille génératrice, et le rang peut être plus petit.\nPour la base de l’image, prendre les colonnes de la matrice échelonnée au lieu des colonnes d’origine correspondant aux pivots.",
     "crumbs": [
       "Parcours",
       "Niveau 1 (L1)",
@@ -536,11 +536,11 @@
     ]
   },
   {
-    "objectID": "algebre-lineaire/05-applications-lineaires.html#mini-projet-python",
-    "href": "algebre-lineaire/05-applications-lineaires.html#mini-projet-python",
+    "objectID": "algebre-lineaire/05-applications-lineaires.html#mini-projet-python-noyau-image-et-théorème-du-rang",
+    "href": "algebre-lineaire/05-applications-lineaires.html#mini-projet-python-noyau-image-et-théorème-du-rang",
     "title": "Chapitre 5 : Applications linéaires",
-    "section": "Mini-projet Python",
-    "text": "Mini-projet Python\nIdée : Visualiser en 2D l’effet d’une application linéaire.",
+    "section": "Mini-projet Python : noyau, image et théorème du rang",
+    "text": "Mini-projet Python : noyau, image et théorème du rang\nOn programme le calcul exact avec des fractions, en reprenant le pivot de Gauss du chapitre 1.\n\nfrom fractions import Fraction\n\ndef echelonner(A):\n    \"\"\"Forme échelonnée réduite de A (Gauss-Jordan, calcul exact) et colonnes pivots.\"\"\"\n    M = [[Fraction(x) for x in ligne] for ligne in A]\n    n, p = len(M), len(M[0])\n    pivots, r = [], 0\n    for c in range(p):\n        if r == n:\n            break\n        l = next((i for i in range(r, n) if M[i][c] != 0), None)\n        if l is None:\n            continue\n        M[r], M[l] = M[l], M[r]\n        M[r] = [x / M[r][c] for x in M[r]]\n        for i in range(n):\n            if i != r:\n                f = M[i][c]\n                M[i] = [a - f * b for a, b in zip(M[i], M[r])]\n        pivots.append(c)\n        r += 1\n    return M, pivots\n\ndef noyau_image(A):\n    \"\"\"Base du noyau, base de l'image et rang de l'application X -&gt; A X.\"\"\"\n    M, pivots = echelonner(A)\n    n, p = len(A), len(A[0])\n    noyau = []\n    for c in (c for c in range(p) if c not in pivots):    # une inconnue libre = un vecteur\n        v = [Fraction(0)] * p\n        v[c] = Fraction(1)\n        for i, pc in enumerate(pivots):\n            v[pc] = -M[i][c]\n        noyau.append(v)\n    image = [[Fraction(A[i][c]) for i in range(n)] for c in pivots]   # colonnes pivots de A\n    assert p == len(noyau) + len(pivots)                                # théorème du rang\n    return noyau, image, len(pivots)\n\ndef texte(vecteur):\n    return [str(x) for x in vecteur]\n\nA = [[1, 1, 0], [0, 1, 1], [1, 0, -1]]      # exemple résolu\nnoyau, image, rang = noyau_image(A)\nprint(\"Base du noyau :\", [texte(v) for v in noyau])    # [['1', '-1', '1']]\nprint(\"Base de l'image :\", [texte(v) for v in image])  # [['1', '0', '1'], ['1', '1', '0']]\nprint(\"Rang :\", rang, \"| dim E = 3 = \", len(noyau), \"+\", rang)\n\nB = [[1, 2, -1], [2, 4, 1]]                  # exercice 2\nnoyau, image, rang = noyau_image(B)\nprint(\"Exercice 2 :\", [texte(v) for v in noyau], \"rang\", rang)   # noyau engendré par (-2, 1, 0)\n\nBase du noyau : [['1', '-1', '1']]\nBase de l'image : [['1', '0', '1'], ['1', '1', '0']]\nRang : 2 | dim E = 3 =  1 + 2\nExercice 2 : [['-2', '1', '0']] rang 2\n\n\nÀ faire :\n\nVérifie à la main que A @ v = 0 pour le vecteur v du noyau de l’exemple résolu.\nTeste une matrice inversible 3\\times3 : que valent alors le noyau et le rang ?\nDans le notebook du chapitre, visualise l’image du carré unité par deux matrices 2\\times2, l’une inversible et l’autre de rang 1.",
     "crumbs": [
       "Parcours",
       "Niveau 1 (L1)",
@@ -552,7 +552,7 @@
     "href": "algebre-lineaire/05-applications-lineaires.html#pour-aller-plus-loin",
     "title": "Chapitre 5 : Applications linéaires",
     "section": "Pour aller plus loin",
-    "text": "Pour aller plus loin\nVoir la page Ressources.",
+    "text": "Pour aller plus loin\n\nCours : Exo7, « Algèbre linéaire », chapitres sur les applications linéaires (voir la page Ressources).\nVidéo : 3Blue1Brown, « Essence of linear algebra » (transformations linéaires et matrices, noyau et image).\nExercices : fiches d’exercices d’Exo7 sur les applications linéaires.",
     "crumbs": [
       "Parcours",
       "Niveau 1 (L1)",
@@ -1388,7 +1388,7 @@
     "href": "glossaire.html",
     "title": "Glossaire",
     "section": "",
-    "text": "Glossaire français, avec l’équivalent anglais pour lire les ressources internationales.\n\n\n\n\n\n\n\n\nFrançais\nAnglais\nDéfinition courte\n\n\n\n\nPivot\npivot\nCoefficient non nul utilisé pour éliminer une colonne\n\n\nMatrice échelonnée\nrow echelon form\nMatrice dont les pivots descendent en escalier\n\n\nRang\nrank\nNombre de pivots, dimension de l’image\n\n\nNoyau\nkernel / null space\nVecteurs envoyés sur zéro par l’application\n\n\nImage\nimage / range\nEnsemble des valeurs prises par l’application\n\n\nBase\nbasis\nFamille libre et génératrice\n\n\nValeur propre\neigenvalue\nScalaire \\lambda tel que Av=\\lambda v pour un v\\neq0\n\n\nVecteur propre\neigenvector\nVecteur v\\neq0 tel que Av=\\lambda v\n\n\n\nAjoute un terme par pull request, en gardant l’ordre alphabétique.\n\n\n\n Retour au sommet"
+    "text": "Glossaire français, avec l’équivalent anglais pour lire les ressources internationales.\n\n\n\n\n\n\n\n\nFrançais\nAnglais\nDéfinition courte\n\n\n\n\nPivot\npivot\nCoefficient non nul utilisé pour éliminer une colonne\n\n\nMatrice échelonnée\nrow echelon form\nMatrice dont les pivots descendent en escalier\n\n\nRang\nrank\nNombre de pivots, dimension de l’image\n\n\nNoyau\nkernel / null space\nVecteurs envoyés sur zéro par l’application\n\n\nImage\nimage / range\nEnsemble des valeurs prises par l’application\n\n\nBase\nbasis\nFamille libre et génératrice\n\n\nApplication linéaire\nlinear map\nApplication f telle que f(\\lambda x+\\mu y)=\\lambda f(x)+\\mu f(y)\n\n\nThéorème du rang\nrank–nullity theorem\n\\dim E=\\dim\\operatorname{Ker}f+\\operatorname{rg}f\n\n\nValeur propre\neigenvalue\nScalaire \\lambda tel que Av=\\lambda v pour un v\\neq0\n\n\nVecteur propre\neigenvector\nVecteur v\\neq0 tel que Av=\\lambda v\n\n\n\nAjoute un terme par pull request, en gardant l’ordre alphabétique.\n\n\n\n Retour au sommet"
   },
   {
     "objectID": "modele/modele-fiche.html",
