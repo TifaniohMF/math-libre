@@ -12,6 +12,8 @@ Glossaire français, avec l'équivalent anglais pour lire les ressources interna
 | Noyau | kernel / null space | Vecteurs envoyés sur zéro par l'application |
 | Image | image / range | Ensemble des valeurs prises par l'application |
 | Base | basis | Famille libre et génératrice |
+| Application linéaire | linear map | Application $f$ telle que $f(\lambda x+\mu y)=\lambda f(x)+\mu f(y)$ |
+| Théorème du rang | rank–nullity theorem | $\dim E=\dim\operatorname{Ker}f+\operatorname{rg}f$ |
 | Valeur propre | eigenvalue | Scalaire $\lambda$ tel que $Av=\lambda v$ pour un $v\neq0$ |
 | Vecteur propre | eigenvector | Vecteur $v\neq0$ tel que $Av=\lambda v$ |
 

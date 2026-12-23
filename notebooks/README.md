@@ -8,6 +8,7 @@ Notebooks Python associés aux chapitres. Code sous licence MIT.
 | `02_inverse_matrice.ipynb` | 2. Calcul matriciel |
 | `03_sous_espaces.ipynb` | 3. Espaces vectoriels |
 | `04_bases_dimension.ipynb` | 4. Bases et dimension |
+| `05_applications_lineaires.ipynb` | 5. Applications linéaires |
 
 ## Lancer un notebook
 

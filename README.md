@@ -26,7 +26,7 @@ Le premier parcours est l'**algèbre linéaire**. D'autres suivront (analyse, pr
 | L1 | 2. Calcul matriciel | Disponible |
 | L1 | 3. Espaces vectoriels | Disponible |
 | L1 | 4. Bases et dimension | Disponible |
-| L1 | 5. Applications linéaires | À venir |
+| L1 | 5. Applications linéaires | Disponible |
 | L1 | 6. Déterminants | À venir |
 | L2 | 7. Valeurs propres et diagonalisation | À venir |
 | L2 | 8. Espaces euclidiens | À venir |
@@ -60,6 +60,7 @@ Les notebooks sont dans le dossier [`notebooks/`](notebooks/). Il y en a un par 
 | 2. Inverse d'une matrice | [Ouvrir](https://colab.research.google.com/github/TifaniohMF/math-libre/blob/main/notebooks/02_inverse_matrice.ipynb) |
 | 3. Sous-espaces | [Ouvrir](https://colab.research.google.com/github/TifaniohMF/math-libre/blob/main/notebooks/03_sous_espaces.ipynb) |
 | 4. Bases et dimension | [Ouvrir](https://colab.research.google.com/github/TifaniohMF/math-libre/blob/main/notebooks/04_bases_dimension.ipynb) |
+| 5. Applications linéaires | [Ouvrir](https://colab.research.google.com/github/TifaniohMF/math-libre/blob/main/notebooks/05_applications_lineaires.ipynb) |
 
 **2. Sur ton ordinateur (Linux, macOS, Windows).**
 
